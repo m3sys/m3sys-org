@@ -1,0 +1,41 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', ({ data }) => !data.draft);
+  const tags = [...new Set(posts.flatMap((post) => post.data.tags))];
+  return tags.map((tag) => ({
+    params: { tag },
+    props: {
+      tag,
+      posts: posts
+        .filter((post) => post.data.tags.includes(tag))
+        .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()),
+    },
+  }));
+}
+
+const { tag, posts } = Astro.props;
+const fmt = (d: Date) => d.toISOString().slice(0, 10);
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+
+<Base title={`Tag: ${tag} | m3sys Blog`} description={`Posts tagged "${tag}" on the m3sys blog — From the Workbench.`}>
+  <div class="pagehead">
+    <span class="k">Blog · Tag</span>
+    <h1>{tag}</h1>
+    <p>{posts.length} {posts.length === 1 ? 'post' : 'posts'} under this tag.</p>
+    <p class="blognav"><a href={base + 'tags/'}>All tags</a><span class="sep">·</span><a href={base}>All posts</a><span class="sep">·</span><a href={base + 'archive/'}>Date archive</a></p>
+  </div>
+
+  {posts.map((post) => (
+    <article class="card" style="margin-top:18px;max-width:840px">
+      <p class="meta" style="margin-top:0">{fmt(post.data.date)}{post.data.tags.length > 0 && <> · {post.data.tags.map((t, i) => <>{i > 0 && ' · '}<a class="taglink" href={`${base}tags/${t}/`}>{t}</a></>)}</>}</p>
+      <h3><a href={`${base}${post.id}/`}>{post.data.title}</a></h3>
+      {post.data.subtitle && <p style="margin:0 0 8px"><i>{post.data.subtitle}</i></p>}
+      <p>{post.data.description}</p>
+      <p style="margin-top:12px"><a class="read" href={`${base}${post.id}/`}>Read →</a></p>
+    </article>
+  ))}
+</Base>

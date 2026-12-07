@@ -1,0 +1,26 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', ({ data }) => !data.draft);
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const fmt = (d: Date) => d.toISOString().slice(0, 10);
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+
+<Base title={`${post.data.title} | m3sys`} description={post.data.description}>
+  <div class="pagehead">
+    <p class="meta" style="margin:0">{fmt(post.data.date)}{post.data.tags.length > 0 && <> · {post.data.tags.map((tag, i) => <>{i > 0 && ' · '}<a class="taglink" href={`${base}tags/${tag}/`}>{tag}</a></>)}</>}</p>
+    <h1>{post.data.title}</h1>
+    {post.data.subtitle && <p style="margin:0"><i>{post.data.subtitle}</i></p>}
+  </div>
+  <article class="postbody">
+    <Content />
+    <p style="margin-top:36px"><a class="backlink" href={base}>← All posts</a></p>
+  </article>
+</Base>

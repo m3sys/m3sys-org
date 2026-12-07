@@ -1,0 +1,1 @@
+{"dependencies":{"@astrojs/rss":"^4.0.12","@astrojs/sitemap":"^3.6.0","astro":"^5.16.0"},"description":"m3sys blog — From the Workbench. Astro, deployed separately at blog.m3sys.org.","name":"m3-blog","scripts":{"build":"astro build","dev":"astro dev","preview":"astro preview"},"type":"module","version":"1.0.0"}

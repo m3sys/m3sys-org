@@ -1,0 +1,32 @@
+# m3sys
+> Systems, data & software studio in Fort Myers, Florida.
+> Data pipelines, automation, and RAG / LLM systems.
+> Full text of this site: https://m3sys.org/llms-full.txt
+
+## Services
+- [Services overview](https://m3sys.org/services/): Five families — Data, Full-Stack, Artificial Intelligence, Automation, Digital Presence — plus on-site services in Southwest Florida.
+- [Data](https://m3sys.org/services/data/): Data Pipelines, Web Scraping & Data Collection, Qualified Lead Gathering.
+- [Full-Stack Development](https://m3sys.org/services/full-stack/): Web Apps, REST API Development, CRM Systems, Websites & Design.
+- [Artificial Intelligence & LLM Systems](https://m3sys.org/services/ai/): RAG Models & LLM Systems, Machine Learning, Chat Bots.
+- [Automation](https://m3sys.org/services/automation/): Workflows, approval queues, monitoring — Data, Full-Stack & Artificial Intelligence wired together.
+- [Digital Presence Management](https://m3sys.org/services/digital-presence/): Search Engine Optimization, Search Engine Marketing, Siloed Page Design, Original Content Creation & Automated Publishing, Social Media Management.
+- [On-Site Services](https://m3sys.org/services/on-site/): Equipment install, computer setup & data transfer, server & office networks in Fort Myers, Cape Coral, Lehigh Acres & Estero.
+
+## Products
+- Surface: https://surface.m3sys.org
+- Data — SWFL Real Estate Enriched Data: https://m3sys.org/products/
+- m3tacrawl — scraping platform (in build): https://m3sys.org/products/
+
+## About
+- About & Initiatives: https://m3sys.org/about/
+
+## Blog
+- [From the Workbench](https://m3sys.org/blog/): Writing from m3sys on data pipelines, software, and Artificial Intelligence — what works, what doesn't, and what it costs.
+- [Tech Debt at Machine Speed](https://m3sys.org/blog/tech-debt-at-machine-speed/): LLMs produce plausible code faster than anyone can review it, so tech debt now accumulates at generation speed — what that debt looks like and the guardrails that keep a codebase clean.
+- [Impact of AI on Software Roles](https://m3sys.org/blog/impact-of-ai-on-software-roles/): AI is reshaping software engineering — augmentation over replacement, a rising bar for juniors, and new roles emerging as routine coding gets delegated to the machine.
+- [Tags](https://m3sys.org/blog/tags/): Every topic on the blog, counted — browse posts by tag.
+- [Archive](https://m3sys.org/blog/archive/): Every post, grouped by year and month.
+- RSS: https://m3sys.org/blog/rss.xml
+
+## Code
+- GitHub: https://github.com/m3sys

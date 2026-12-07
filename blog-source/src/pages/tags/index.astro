@@ -1,0 +1,32 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+const posts = await getCollection('blog', ({ data }) => !data.draft);
+const counts = new Map<string, number>();
+for (const post of posts) {
+  for (const tag of post.data.tags) counts.set(tag, (counts.get(tag) ?? 0) + 1);
+}
+const tags = [...counts.entries()]
+  .map(([tag, count]) => ({ tag, count }))
+  .sort((a, b) => a.tag.localeCompare(b.tag));
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+
+<Base title="Tags | m3sys Blog" description="Every tag used on the m3sys blog — From the Workbench — with the number of posts under each.">
+  <div class="pagehead">
+    <span class="k">Blog · Tags</span>
+    <h1>Tags</h1>
+    <p>Every topic on the workbench, counted. Pick a tag to see its posts.</p>
+    <p class="blognav"><a href={base}>All posts</a><span class="sep">·</span><a href={base + 'archive/'}>Date archive</a></p>
+  </div>
+
+  <div class="taggrid">
+    {tags.map(({ tag, count }) => (
+      <a class="tagchip" href={`${base}tags/${tag}/`}>
+        <span>{tag}</span>
+        <span class="count">{count} {count === 1 ? 'post' : 'posts'}</span>
+      </a>
+    ))}
+  </div>
+</Base>

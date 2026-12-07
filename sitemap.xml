@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://m3sys.org/</loc></url>
+  <url><loc>https://m3sys.org/services/</loc></url>
+  <url><loc>https://m3sys.org/services/data/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://m3sys.org/services/full-stack/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://m3sys.org/services/ai/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://m3sys.org/services/automation/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://m3sys.org/services/digital-presence/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://m3sys.org/services/on-site/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://m3sys.org/products/</loc></url>
+  <url><loc>https://m3sys.org/about/</loc></url>
+  <url><loc>https://m3sys.org/blog/</loc></url>
+  <url><loc>https://m3sys.org/blog/tech-debt-at-machine-speed/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://m3sys.org/blog/impact-of-ai-on-software-roles/</loc><lastmod>2026-10-01</lastmod></url>
+  <url><loc>https://m3sys.org/blog/tags/</loc></url>
+  <url><loc>https://m3sys.org/blog/tags/agents/</loc></url>
+  <url><loc>https://m3sys.org/blog/tags/ai/</loc></url>
+  <url><loc>https://m3sys.org/blog/tags/engineering/</loc></url>
+  <url><loc>https://m3sys.org/blog/tags/future-of-work/</loc></url>
+  <url><loc>https://m3sys.org/blog/tags/llm/</loc></url>
+  <url><loc>https://m3sys.org/blog/tags/software-engineering/</loc></url>
+  <url><loc>https://m3sys.org/blog/tags/tech-debt/</loc></url>
+  <url><loc>https://m3sys.org/blog/archive/</loc></url>
+  <url><loc>https://m3sys.org/blog/rss.xml</loc></url>
+</urlset>

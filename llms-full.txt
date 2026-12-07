@@ -1,0 +1,278 @@
+# m3sys — full site text
+> Systems, data & software studio in Fort Myers, Florida. https://m3sys.org
+> Contact: travis@m3sys.org · GitHub: https://github.com/m3sys
+
+## Services
+
+Home / services/
+Services · /services/Data, software & AI systems — built to keep runningNot a flat list. Five families, and everything sits inside one of them — APIs inside Full-Stack, RAG inside AI, qualified leads inside Data, being found inside Digital Presence — so you can see exactly what a project includes. One standard across all of it: you describe the problem in plain language, you get a flat quote and a realistic timeline before anything starts, and nothing goes live unapproved.
+01 · Data — Data Pipelines · Web Scraping · Qualified Lead Gathering
+02 · Full-Stack Development — Web Apps · REST APIs · CRM Systems · Websites
+03 · AI — RAG & LLM Systems · Machine Learning · Chat Bots
+04 · Automation — Cross-cutting: wires Data, Full-Stack & Artificial Intelligence into a running system
+05 · Digital Presence Management — SEO · Search Engine Marketing · Siloed Page Design · Content · Social Media
+On-Site Services — Hands-on help in Southwest Florida, separate from the families
+Family 01 · DataData
+Getting data out of where it lives, cleaning it, and delivering it in a form you can sell, search, or act on. Pipelines are the core; scraping and qualified leads are how the data gets in and out.
+Data · CoreData Pipelines
+End-to-end pipelines that move data from where it lives to where it's useful — and keep doing it after the site, file format, or source changes underneath them.
+- Scrapers & crawlers: URL parameters first, API/XHR emulation second, full rendering only when there's no cheaper way
+- Raw captures stored first, so a parser fix never means a re-crawl
+- Cleaning, joining & deduplication — e.g. foreclosure CSVs joined to county property records on Parcel ID / strap
+- Scheduled runs, loud failure on zero rows, and a repair loop when a source changes
+DELIVERABLES
+CSV · Excel · JSON · SQLite · API
+Markdown exports for LLMs
+STACK
+Node.js · Python · SQLite
+Cloudflare · Object storage
+GOOD FIT
+Directories, listings, prices,
+public records, lead data
+See the data product →
+↳ Sub-services — part of Data
+Data ↳ ScrapingWeb Scraping & Data Collection
+One-off or recurring extraction, built the cheapest reliable way first — the collection layer that feeds the pipelines above.
+- Directory, listing & price scrapers; public-records pulls
+- URL parameters first, API/XHR emulation second, rendering last
+- Raw captures stored before parsing, so fixes never need a re-crawl
+- Delivered as Excel, CSV, JSON, API — or Markdown for LLMs
+Data ↳ LeadsQualified Lead Gathering
+Not raw lists — leads gathered, enriched, deduplicated, and qualified against the criteria you actually sell to. This is Data aimed at a buyer, not a database.
+- Source gathering from public records, directories & listings
+- Enrichment: owner, contact, history & context on every row
+- Qualification filters: location, value, distress signals, recency
+- Delivered ready to work: CSV, Excel, CRM import, or plain text
+Family 02 · Full-Stack DevelopmentFull-Stack Development
+The whole application, from database to interface. APIs, CRM systems, and websites aren't separate trades here — they're parts of a full-stack build, scoped on their own when that's all you need.
+Full-Stack · CoreFull-Stack Development
+Complete web applications from database to interface — designed, built, and deployed as one coherent system, not a pile of disconnected parts.
+- Front end, back end, database, auth, and hosting — one builder, no handoff gaps
+- Dashboards, customer portals, internal tools, and subscription products like Surface
+- Built on Node.js and modern web standards; deployed to Cloudflare and other edge hosting
+- Clean structure from day one: separate layers, shared code, checks that keep AI-written code from turning to debt
+DELIVERABLES
+Working web app + source
+Database schema & seed data
+Deployed & documented
+STACK
+Node.js · JavaScript / TypeScript
+SQLite / Postgres · Cloudflare
+HTML / CSS · REST & APIs
+GOOD FIT
+SaaS tools, portals, dashboards,
+booking & workflow systems
+See a live product ↗
+↳ Sub-services — part of Full-Stack
+Full-Stack ↳ APIsREST API Development
+Clean, documented APIs that let your systems — and your customers' systems — talk to each other reliably. The interface layer of a full-stack build, available on its own.
+- API design: resources, auth, versioning, rate limits
+- Build & integration: connect CRMs, payment, maps, and third-party services
+- Data APIs over your existing datasets and pipelines
+- Docs and examples a developer can actually use
+Full-Stack ↳ CRMCRM Systems
+A CRM shaped around how you actually follow up — pipelines, stages, and reminders — instead of a generic tool you fight every day. A full-stack app pointed at your leads, often fed directly by Qualified Lead Gathering.
+- Custom CRM build or setup & cleanup of an existing one
+- Lead intake from forms, APIs, and enriched data feeds
+- Pipelines, follow-up queues, and approval workflows
+- Import, dedupe & enrichment of your existing contacts
+Full-Stack ↳ WebsitesWebsites & Design
+Fast, clear sites for local businesses, with Google Business Profile tie-ins — the public face of a full-stack build. You own the site. No hostage situations.
+- Brochure & service sites that load fast and read clearly
+- Booking, inquiry & lead-capture flows wired into your tools
+- Google Business Profile tie-ins via Surface
+- You own the site, the domain, and the content
+Family 03 · Artificial IntelligenceArtificial Intelligence & LLM Systems
+Practical AI grounded in your own data — not demos. RAG is the foundation most of it stands on; machine learning and chat bots are what get built on top of it.
+Artificial Intelligence · CoreAI Systems, Grounded in Your Data
+An LLM is only useful when it answers from your sources, inside your workflows, with a way to check it. That's the shape of every AI build here — the three sub-services below are the ways it ships.
+- Grounded first: your documents, records, and datasets are the source of truth
+- Evaluation built in: test questions with known answers, so quality is measured, not vibes
+- Human review before anything generated goes live or reaches a customer
+- Models placed inside pipelines and products — not bolted on as a novelty
+INCLUDES
+RAG & LLM Systems
+Machine Learning
+Chat Bots
+PRINCIPLE
+Answers from your sources,
+with citations — or it
+doesn't ship.
+Code on GitHub ↗
+↳ Sub-services — part of Artificial Intelligence
+Artificial Intelligence ↳ RAGRAG Models & LLM Systems
+Retrieval-augmented generation over your own documents and data — so an LLM answers from your sources, with citations, instead of improvising. The foundation the chat bots below are built on.
+- Ingestion pipelines: PDFs, web pages, and databases chunked, embedded, and kept fresh
+- Graph-friendly data modelling (items & attributes added freely, queried as a graph)
+- LLM-written scrapers and classifiers inside pipelines, with human review before anything ships
+- Evaluation: test questions with known answers, so quality is measured, not vibes
+DELIVERABLES
+RAG endpoint or chat UI
+Source-cited answers
+Ingestion + refresh pipeline
+GOOD FIT
+Docs, catalogues, records,
+support knowledge, research
+Artificial Intelligence ↳ MLMachine Learning
+Practical ML applied to real business data — classification, prediction, and pattern-finding — without the research-lab overhead.
+- Classifiers & scoring: lead scoring, document & listing classification
+- Prediction on your historical data: demand, churn, and outcome signals
+- LLM + ML pipelines: models inside data workflows, evaluated on real examples
+- Honest scoping first: if a rule or a spreadsheet does it better, we say so
+Artificial Intelligence ↳ Chat BotsChat Bots
+Chat bots that answer from your real information — your services, prices, hours, and documents — and hand off to a human when they should. In practice: a RAG system with a conversation in front of it.
+- Website & customer-support bots grounded in your own content (RAG-backed, with sources)
+- Lead-capture bots that qualify visitors and book the next step
+- Internal bots for staff: look up records, policies, and inventory in plain language
+- Guardrails, fallback answers, and human handoff built in from the start
+Family 04 · AutomationAutomation
+The cross-cutting family. Automation isn't a separate silo — it's what happens when Data, Full-Stack, and AI are wired together so the repetitive work runs itself, with a human on the gate.
+Automation · CoreAutomation
+The repetitive work your business does by hand, turned into a system — with a human on the gate wherever a mistake would be public or expensive.
+- Google Business Profile posts & images prepared automatically, published only after approval
+- Internal tools: lead intake, enrichment, dedupe, and delivery without copy-paste
+- Self-healing workflows: when an input changes, the system flags it instead of silently producing garbage
+- Monitoring after launch, so “it stopped working last month” never happens quietly
+DELIVERABLES
+Working system + dashboard
+Approval queues · Run logs
+Plain-English runbook
+PRINCIPLE
+Automate the draft.
+A person approves the publish.
+See it live in Surface ↗
+How it composes: a typical automation is a Data pipeline feeding a Full-Stack dashboard, with an AI step doing the drafting or classifying in between. You can buy any layer on its own — automation is just the three families, running.
+Family 05 · Digital Presence ManagementDigital Presence Management
+Be found. Everything a customer meets before they meet you lives here — the search result, the ad, the page, the profile — and whether any of it makes them choose you. Visibility isn’t a one-time setup; it’s upkeep. This family is the upkeep, run as one job.
+Digital Presence · CoreYour Presence, Run as One Job
+SEO, ads, content, and social usually get sold separately, by people who never talk to each other. They’re one job: a customer searches, sees something, and decides. Here the parts are planned together — the silo structure gives content somewhere to rank, the content gives ads somewhere worth landing, and the profiles prove the business behind it all is real and current.
+- One plan across search, ads, content, and social — not four vendors guessing at each other
+- Built for service-area businesses first: be the answer in the towns you actually serve
+- Judged on calls and enquiries, not vanity metrics — rankings are a means, not the report
+- Human review before anything publishes — the same gate as the rest of this site
+INCLUDES
+Search Engine Optimization
+Search Engine Marketing
+Siloed Page Design
+Content Creation & Publishing
+Social Media Management
+PRINCIPLE
+Be the answer in the towns
+you serve — or someone
+else is.
+See Surface ↗
+↳ Sub-services — part of Digital Presence
+Digital Presence ↳ SEOSearch Engine Optimization
+The technical and on-page work that decides whether search engines can read your site and whether it’s worth ranking — plus local SEO for service-area businesses, where the search is “near me” and the map listing is the front page. SEO is the foundation the rest of this family stands on.
+- Technical SEO: crawlability, indexation, speed, structured data, and metadata that isn’t broken
+- On-page optimization: one topic per page, titles and headings matched to how people actually search
+- Local SEO: Google Business Profile, service-area pages, and listings that agree with each other
+- Honest scoping first: nobody can guarantee a ranking — anyone who promises #1 is selling a story
+DELIVERABLES
+Technical audit + fix list
+Optimized pages & metadata
+Local profiles claimed & tuned
+GOOD FIT
+Trades, clinics, shops, local
+services — anyone whose
+customers search first
+Digital Presence ↳ SEMSearch Engine Marketing
+Paid search that buys the clicks SEO is still earning — geo-targeted to the areas you actually serve, so the budget reaches your customers instead of the whole state. Backlinking lives here too: earning the off-site mentions that tell search engines other sites vouch for you.
+- Geo-targeted campaigns: radius and service-area targeting around the towns you work
+- Keywords and budgets scoped small and measured before anything scales
+- Landing pages matched to each ad, so the click lands somewhere that converts
+- Backlinking: real placements and citations from relevant sites — no link farms, no schemes
+Digital Presence ↳ SilosSiloed Page Design
+Site architecture built as topic silos — one subject per section, every page supporting the pages around it, nothing orphaned. This site is built that way: each service family has its own silo, and search engines and readers alike can tell what each section is about.
+- One topic per silo, one intent per page — no page competing against its own site
+- Internal linking that shows what each section covers and why it matters
+- Structure planned before a word is written, so content has somewhere to go
+- New builds, or a restructure of a site that grew one page at a time
+Digital Presence ↳ ContentOriginal Content Creation & Automated Content Publishing
+Original articles and pages written for your business — not spun, not scraped, not filler — published on an automated schedule. The pipeline handles drafting and the calendar; a person reviews every piece before it goes live. Always.
+- Original content: service pages, articles, and guides drawn from your real work
+- Automated publishing: drafted, queued, and scheduled by the pipeline
+- Human review before anything goes live — no exceptions, no direct-to-publish
+- Every piece feeds a silo: a topic, a page, and a reason to exist
+Digital Presence ↳ SocialSocial Media Management
+The profiles customers check to decide whether you’re real, current, and still operating. Kept consistent and posted to on a schedule — because a page abandoned in 2021 says something too, and it isn’t good.
+- Profile setup and cleanup: names, details, photos, and links consistent across platforms
+- Scheduled posting drawn from the same content pipeline as your website
+- Reviews and messages monitored; anything sensitive goes to a human, not a template
+- Honest scoping first: if your customers aren’t on a platform, we won’t sell you a presence there
+Local · Separate from the familiesOn-Site Services
+Hands-on help in Southwest Florida — not software, kept separate from the families above on purpose.
+On-Site Services
+Fort Myers, Cape Coral, Lehigh Acres & Estero. Equipment install, computer setup & data transfer, server & office networks. Most jobs flat-rated $50–$100, quoted first.
+Not sure which family it is?
+Describe the problem in plain language anyway. Part of the quote is placing it — Data, Full-Stack, Artificial Intelligence, Automation, Digital Presence, or a mix — and saying honestly when a simpler thing does the job.
+How we work →
+
+## Products
+
+Home / products/
+Products · /products/Built once, working alwaysTwo product lines: Surface for local visibility, and Data — enriched datasets and the platform that produces them.
+Live — surface.m3sys.orgSurface
+A subscription that keeps local businesses visible on Google. Posts and images are prepared automatically, reviewed by a human, and published only after approval — automation with a person on the gate.
+- Dashboard queues GBP posts and images for one-tap approval
+- Fulfilment mostly automated; first customers fine-tune the rest
+- Human review before anything goes live — always
+FOR
+Local businesses that need
+to be found on Google
+STATUS
+Live · Taking customers
+Visit Surface ↗
+DataEnriched data, ready to work
+Public records are public — but they're scattered, messy, and in three different formats. Data products are those sources collected, joined, and cleaned into one usable dataset.
+Data · FlagshipSouthwest Florida Real Estate — Enriched Data
+Lee County property data enriched end-to-end: county appraiser records joined with foreclosure filings on Parcel ID, so every row carries the property, the owner, the history, and the event — not just an address.
+Field groupWhat's in itPropertyParcel ID (strap), address, assessed value, property typeOwnerOwner name & mailing address from county recordsHistorySales history, permits, assigned contractor contact infoDistress signalsForeclosure case number, final judgment, sale date; lis pendens filings (MVP scope)
+Built for investors and wholesalers working Lee County — motivated-seller lists for outreach and investor meetings, refreshed from source. Ask for the current coverage window and a sample before you buy anything.
+COVERAGE
+Lee County, FL (base)
+Charlotte County — next
+SOURCES
+County appraiser (LEEPa)
+Clerk foreclosure records
+DELIVERY
+CSV · Excel · SQLite
+Plain-text lists on request
+USE CASES
+Motivated-seller outreach
+Investor / REIA lists
+Contractor lead lists
+How the pipeline is built →
+Data · In buildm3tacrawl
+The crawler built from the meta. Give it a domain and the dataset you want: it profiles the site, then generates the scraper from that profile — no hand-written scraper per site. It's the engine underneath the enriched data products above, and usage of the platform itself will be sold alongside them.
+- Chainable by design: scrapers are nodes — source, scraper, transform, join, sink — composed into pipelines, so one scrape's output can feed the next
+- Self-enriching items: a scraped item can trigger a further scrape to enrich itself, instead of waiting for a separate job
+- Raw captures stored first, typed items flowing between nodes — when a site changes, only the broken node gets repaired
+- Two ways to buy: the data it produces, or usage of the platform to run your own pipelines
+STATUS
+In build — powering the
+Lee County data products
+HOW IT WORKS
+Domain + dataset in
+Site profile (the meta)
+Scraper generated from it
+ARCHITECTURE
+Typed items · Chainable nodes
+Reactive scrape triggers
+Cloudflare Workers / Queues / D1 / R2
+How the pipelines are built →
+
+## Blog
+
+Home / blog/
+Blog · /blog/From the Workbench
+Notes from building data pipelines, software, and AI systems — the reasoning public, not just the results.
+Tech Debt at Machine Speed — 2026-11-23
+The LLM wrote it fast. Now who maintains it? LLMs produce plausible code faster than anyone can review it, so tech debt now accumulates at generation speed. Here's what that debt looks like, why it happens, and the guardrails that keep a codebase clean.
+https://m3sys.org/blog/tech-debt-at-machine-speed/
+Impact of AI on Software Roles — 2026-10-01
+AI is reshaping software engineering — augmentation over replacement, a rising bar for juniors, and new roles emerging as routine coding gets delegated to the machine.
+https://m3sys.org/blog/impact-of-ai-on-software-roles/
+Tags — every topic on the blog, counted: https://m3sys.org/blog/tags/
+Archive — every post by year and month: https://m3sys.org/blog/archive/
+RSS: https://m3sys.org/blog/rss.xml
