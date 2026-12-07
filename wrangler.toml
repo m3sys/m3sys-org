@@ -1,0 +1,5 @@
+name = "m3sys"
+compatibility_date = "2026-12-02"
+
+[assets]
+directory = "."
