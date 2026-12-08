@@ -54,41 +54,12 @@ body.is-home .topnav{display:none}
 .nav-toggle.is-open .nav-toggle-bars span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 .breadcrumb{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--dim);letter-spacing:.08em;margin:26px 0 0}
 .breadcrumb a{color:var(--gold);text-decoration:none}
-.stage{position:relative;min-height:calc(100svh - 130px);display:flex;align-items:center;justify-content:center;padding:60px 0 30px}
-body.is-home .stage{min-height:calc(100svh - 110px);padding-top:28px}
-.stage-core{position:relative;width:min(86vmin,700px);aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;flex:none}
-.stage-geo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.spin-a{transform-origin:250px 250px;animation:spin 90s linear infinite}.spin-b{transform-origin:250px 250px;animation:spinr 65s linear infinite}.spin-c{transform-origin:250px 250px;animation:spin 140s linear infinite}.spin-d{transform-origin:250px 250px;animation:spin 175s linear infinite}.spin-e{transform-origin:250px 250px;animation:spinr 115s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}@keyframes spinr{to{transform:rotate(-360deg)}}
-.stage-geo :is(circle,polygon,ellipse,path,line):not(.dashfade){stroke-dasharray:3000;stroke-dashoffset:3000;animation:geoDraw 1.5s cubic-bezier(.45,0,.25,1) both}
-.stage-geo g:nth-of-type(2) :is(circle,polygon,ellipse,path,line):not(.dashfade){animation-delay:.22s}
-.stage-geo g:nth-of-type(3) :is(circle,polygon,ellipse,path,line):not(.dashfade){animation-delay:.4s}
-.stage-geo g:nth-of-type(4) :is(circle,polygon,ellipse,path,line):not(.dashfade){animation-delay:.58s}
-.stage-geo g:nth-of-type(5) :is(circle,polygon,ellipse,path,line):not(.dashfade){animation-delay:.76s}
-.stage-geo g:nth-of-type(6) :is(circle,polygon,ellipse,path,line):not(.dashfade){animation-delay:.94s}
+
 @keyframes geoDraw{from{stroke-dashoffset:3000}to{stroke-dashoffset:0}}
-.stage-geo .dashfade{opacity:0;animation:introFade 1.2s ease 1s both}
-.stage-geo circle[stroke="none"]{stroke-dasharray:none;stroke-dashoffset:0;opacity:0;animation:introFade 1s ease 1.35s both}
 @keyframes introFade{from{opacity:0}to{opacity:1}}
-.logo{animation:logoIn 1s ease 1.5s both;position:relative;z-index:2;display:flex;align-items:center;justify-content:center}
 @keyframes logoIn{from{opacity:0;transform:scale(.93)}to{opacity:1;transform:scale(1)}}
-.logo::before{content:"";position:absolute;inset:50% auto auto 50%;width:150%;aspect-ratio:1/1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(201,168,106,.30) 0%,rgba(201,168,106,.12) 38%,rgba(125,216,204,.05) 58%,transparent 72%);pointer-events:none}
-.logo-mark{position:relative;width:clamp(180px,32vmin,300px);height:auto;display:block;animation:logopulse 5.5s ease-in-out infinite}
 @keyframes logopulse{0%,100%{filter:drop-shadow(0 0 6px rgba(238,217,160,.8)) drop-shadow(0 0 20px rgba(201,168,106,.55)) drop-shadow(0 0 52px rgba(201,168,106,.32))}50%{filter:drop-shadow(0 0 9px rgba(238,217,160,.95)) drop-shadow(0 0 30px rgba(201,168,106,.8)) drop-shadow(0 0 78px rgba(201,168,106,.5))}}
-.tlink{position:absolute;z-index:3;text-decoration:none;text-align:center;padding:12px 10px;--ray-len:clamp(52px,11vmin,118px);animation:linkIn .8s ease both}
 @keyframes linkIn{from{filter:brightness(.45)}to{filter:brightness(1)}}
-.tl-services{animation-delay:2.05s}.tl-blog{animation-delay:2.2s}.tl-products{animation-delay:2.35s}.tl-about{animation-delay:2.5s}
-.tlink::before{content:"";display:block;width:7px;height:7px;background:var(--gold);transform:rotate(45deg);margin:0 auto 12px}
-.tlink .t-name{position:relative;display:inline-block;font-family:Cinzel,serif;font-weight:700;font-size:clamp(21px,2.7vmin,28px);letter-spacing:.06em;line-height:1.1;padding-bottom:9px}
-.tlink .t-name::after{content:"";position:absolute;left:2px;right:2px;bottom:0;height:2px;background:linear-gradient(90deg,rgba(201,168,106,.15),var(--gold2) 22%,var(--gold) 55%,var(--teal) 130%);box-shadow:0 0 10px rgba(201,168,106,.75);transform:scaleX(0);transition:transform .45s cubic-bezier(.22,1,.36,1) .16s}
-.tlink:hover .t-name{color:var(--gold2)}.tlink:hover .t-name::after{transform:scaleX(1)}
-.t-ray{position:absolute;pointer-events:none;opacity:0;transition:transform .5s cubic-bezier(.22,1,.36,1),opacity .25s ease}
-.t-ray::after{content:"";position:absolute;width:6px;height:6px;background:var(--gold2);transform:rotate(45deg)}
-.tlink:hover .t-ray{opacity:1;transform:none}
-.tl-services{top:20px;left:50%;transform:translateX(-50%)}.tl-services .t-ray{left:50%;top:calc(100% + 1px);width:2px;height:var(--ray-len);margin-left:-1px;background:linear-gradient(to bottom,var(--gold2),rgba(201,168,106,.55));transform:scaleY(0);transform-origin:bottom center}.tl-services .t-ray::after{bottom:-3px;left:50%;margin-left:-3px}
-.tl-products{bottom:20px;left:50%;transform:translateX(-50%)}.tl-products .t-ray{left:50%;bottom:calc(100% + 1px);width:2px;height:var(--ray-len);margin-left:-1px;background:linear-gradient(to top,var(--gold2),rgba(201,168,106,.55));transform:scaleY(0);transform-origin:top center}.tl-products .t-ray::after{top:-3px;left:50%;margin-left:-3px}
-.tl-blog{right:6px;top:50%;transform:translateY(-50%)}.tl-blog .t-ray{right:calc(100% + 2px);top:50%;width:clamp(64px,13vw,190px);height:2px;margin-top:-1px;background:linear-gradient(to left,var(--gold2),rgba(201,168,106,.55));transform:scaleX(0);transform-origin:left center}.tl-blog .t-ray::after{left:-3px;top:50%;margin-top:-3px}
-.tl-about{left:6px;top:50%;transform:translateY(-50%)}.tl-about .t-ray{left:calc(100% + 2px);top:50%;width:clamp(64px,13vw,190px);height:2px;margin-top:-1px;background:linear-gradient(to right,var(--gold2),rgba(201,168,106,.55));transform:scaleX(0);transform-origin:right center}.tl-about .t-ray::after{right:-3px;top:50%;margin-top:-3px}
 .homefoot{text-align:center;padding:6px 0 34px;color:var(--muted);font-size:14px}
 .homefoot a{color:var(--gold2);font-weight:700}
 .page{display:none;padding-bottom:20px}.page.active{display:block;animation:pageIn .35s ease both}
@@ -186,9 +157,9 @@ footer b{color:var(--text)}footer a{color:var(--muted);text-decoration:none}foot
 .social-btn{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:9px 16px;border:1px solid var(--line-bright);border-radius:999px;background:#0d0b07;color:var(--text)!important;text-decoration:none;font-weight:800;font-size:13.5px;letter-spacing:.03em;line-height:1}
 .social-btn svg{width:20px;height:20px;flex:none;fill:currentColor}
 .social-btn:hover{border-color:var(--gold2);color:var(--gold2)!important;background:#14110a}
-@media (prefers-reduced-motion:reduce){.spin-a,.spin-b,.spin-c,.spin-d,.spin-e{animation:none}#geo,.logo,.tlink,.stage-geo .dashfade,.stage-geo circle[stroke="none"]{animation:none}.stage-geo :is(circle,polygon,ellipse,path,line):not(.dashfade){animation:none;stroke-dashoffset:0}.stage-geo .dashfade,.stage-geo circle[stroke="none"]{opacity:1}html{scroll-behavior:auto}.page.active{animation:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.page.active{animation:none}}
 @media (max-width:1080px){.grid3{grid-template-columns:1fr}.grid2,.wide,.contact{grid-template-columns:1fr}.wide .side{border-left:0;border-top:1px solid var(--line)}}
-@media (max-width:900px){.stage{flex-direction:column;min-height:calc(100svh - 185px);padding:30px 0 6px}.stage-core{width:min(94vw,500px);order:1}.tlink{display:none}.t-ray{display:none}}
+@media (max-width:900px){}
 @media (max-width:640px){.wrap{padding:0 16px}.contact{padding:26px 20px}.navlinks a{padding:8px 9px;font-size:12px}}
 @media (max-width:900px){
   body.is-home .topnav{display:flex}
@@ -213,12 +184,12 @@ footer b{color:var(--text)}footer a{color:var(--muted);text-decoration:none}foot
   <a class="brand" href="/" data-route aria-label="m3sys — home"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><polygon points="60,6 107,33 107,87 60,114 13,87 13,33" stroke="#c9a86a" stroke-width="5"/><path d="M40 76 V42 L60 62 L80 42 V76" stroke="#f7ecc9" stroke-width="8" stroke-linejoin="round"/></svg><span aria-hidden="true">m<span class="brand-num">3</span>sys</span></a>
   <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav"><span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-toggle-label">Menu</span></button>
   <nav class="navlinks" id="primaryNav" aria-label="Primary">
-    <a href="/services/" data-route data-nav="services">Services</a>
-    <a href="/products/" data-route data-nav="products">Products</a>
-    <a href="/about/" data-route data-nav="about">About</a>
-    <a href="/blog/">Blog</a>
-    <a class="gh" href="https://github.com/m3sys" target="_blank" rel="noopener" aria-label="m3sys on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/></svg></a>
-  </nav>
+          <a href="/about/" data-route data-nav="about">About</a>
+          <a href="/blog/">Blog</a>
+          <a href="/products/" data-route data-nav="products">Products</a>
+          <a href="/services/" data-route data-nav="services">Services</a>
+          <a class="gh" href="https://github.com/m3sys" target="_blank" rel="noopener" aria-label="m3sys on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/></svg></a>
+        </nav>
 </header>
 <main id="top">
 <section class="page active" data-page="deploy">
@@ -284,7 +255,7 @@ Sitemap: https://m3sys.org/sitemap.xml</pre><button class="btn ghost copyfile" d
         <li><a href="/products/" data-route>Products</a></li>
         <li><a href="/about/" data-route>About</a></li>
         <li><a href="/blog/">Blog</a></li>
-        <li><a href="/about/#initiatives" data-route>Initiatives</a></li>
+        
       </ul>
     </nav>
     <nav class="foot-col" aria-label="Products">
