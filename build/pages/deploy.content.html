@@ -1,0 +1,46 @@
+<section class="page active" data-page="deploy">
+  <p class="breadcrumb"><a href="/" data-route>Home</a> / deploy/</p>
+  <div class="pagehead"><span class="k">Deploy · Cloudflare Pages</span><h1>Plain static files. Deploy as-is.</h1><p>No build server, no database, no CMS. In a Pages deployment each route below is a real folder with its own <code>index.html</code>, title, and meta description — the same structure a simple SSG (Astro, Hugo) would output. The companion files also live in this artifact under <code>assets/</code> for export.</p></div>
+  <div class="deploy"><h3 style="margin-top:0">Site map — every page in sitemap.xml</h3>
+  <table class="schema"><tr><th>URL</th><th>Title</th><th>Source</th></tr>
+  <tr><td>/</td><td>m3sys — Systems, Data &amp; Software</td><td>index.html (interface)</td></tr>
+  <tr><td>/services/</td><td>Services — Data, Full-Stack &amp; AI | m3sys</td><td>services/index.html</td></tr>
+  <tr><td>/products/</td><td>Products — Surface &amp; SWFL Real Estate Data | m3sys</td><td>products/index.html</td></tr>
+  <tr><td>/about/</td><td>About &amp; Initiatives | m3sys</td><td>about/index.html</td></tr></table>
+  <p style="color:var(--muted);font-size:14px">Pages settings: framework preset <strong style="color:var(--text)">None</strong>, build command empty, output directory = project root. Clean folder URLs need no rewrites; add <code>_redirects</code> only if URLs move later.</p></div>
+  <div class="grid2">
+    <div class="deploy"><h3 style="margin-top:0">robots.txt</h3><pre id="robotsTxt">User-agent: *
+Allow: /
+
+Sitemap: https://m3sys.org/sitemap.xml</pre><button class="btn ghost copyfile" data-target="robotsTxt" type="button">Copy robots.txt</button> <span class="filecopied" role="status" aria-live="polite"></span></div>
+    <div class="deploy"><h3 style="margin-top:0">llms.txt</h3><pre id="llmsTxt"># m3sys
+&gt; Systems, data &amp; software studio in Fort Myers, Florida.
+&gt; Data pipelines, automation, and RAG / LLM systems.
+
+## Services
+- Data (Pipelines, Scraping, Qualified Leads), Full-Stack (Web Apps, REST APIs, CRM, Websites), Artificial Intelligence (RAG, Machine Learning, Chat Bots), Automation, Digital Presence Management (SEO, Search Marketing, Content, Social): https://m3sys.org/services/
+
+## Products
+- Surface: https://surface.m3sys.org
+- Data — SWFL Real Estate Enriched Data: https://m3sys.org/products/
+- m3tacrawl — scraping platform (in build): https://m3sys.org/products/
+
+## Blog
+- Tech Debt at Machine Speed: https://m3sys.org/blog/tech-debt-at-machine-speed/
+
+## About
+- About &amp; Initiatives: https://m3sys.org/about/
+
+## Code
+- GitHub: https://github.com/m3sys</pre><button class="btn ghost copyfile" data-target="llmsTxt" type="button">Copy llms.txt</button> <span class="filecopied" role="status" aria-live="polite"></span></div>
+  </div>
+  <div class="deploy"><h3 style="margin-top:0">sitemap.xml</h3><pre id="sitemapTxt">&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
+  &lt;url&gt;&lt;loc&gt;https://m3sys.org/&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://m3sys.org/services/&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://m3sys.org/products/&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://m3sys.org/blog/&lt;/loc&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://m3sys.org/blog/tech-debt-at-machine-speed/&lt;/loc&gt;&lt;lastmod&gt;2026-11-23&lt;/lastmod&gt;&lt;/url&gt;
+  &lt;url&gt;&lt;loc&gt;https://m3sys.org/about/&lt;/loc&gt;&lt;/url&gt;
+&lt;/urlset&gt;</pre><button class="btn ghost copyfile" data-target="sitemapTxt" type="button">Copy sitemap.xml</button> <span class="filecopied" role="status" aria-live="polite"></span></div>
+</section>

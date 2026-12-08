@@ -1,0 +1,43 @@
+<section class="page active" data-page="products">
+  <p class="breadcrumb"><a href="/" data-route>Home</a> / products/</p>
+  <div class="pagehead"><span class="k">Products · /products/</span><h1>Built once, working always</h1><p>Two product lines: <strong style="color:var(--text)">Surface</strong> for local visibility, and <strong style="color:var(--text)">Data</strong> — enriched datasets and the platform that produces them.</p></div>
+  <div class="wide"><div><span class="tag">Live — surface.m3sys.org</span><h3>Surface</h3><p>A subscription that keeps local businesses visible on Google. Posts and images are prepared automatically, reviewed by a human, and published only after approval — automation with a person on the gate.</p><ul><li>Dashboard queues GBP posts and images for one-tap approval</li><li>Fulfilment mostly automated; first customers fine-tune the rest</li><li>Human review before anything goes live — always</li></ul></div><div class="side"><p class="spec">FOR
+Local businesses that need
+to be found on Google
+
+STATUS
+Live · Taking customers</p><p><a class="btn gold" href="https://surface.m3sys.org" target="_blank" rel="noopener">Visit Surface ↗</a></p></div></div>
+  <div class="pagehead" style="padding-top:18px"><span class="k">Data</span><h2>Enriched data, ready to work</h2><p>Public records are public — but they're scattered, messy, and in three different formats. Data products are those sources collected, joined, and cleaned into one usable dataset.</p></div>
+  <div class="wide"><div><span class="tag">Data · Flagship</span><h3>Southwest Florida Real Estate — Enriched Data</h3><p>Lee County property data enriched end-to-end: county appraiser records joined with foreclosure filings on Parcel ID, so every row carries the property, the owner, the history, and the event — not just an address.</p>
+  <table class="schema"><tr><th>Field group</th><th>What's in it</th></tr><tr><td>Property</td><td>Parcel ID (strap), address, assessed value, property type</td></tr><tr><td>Owner</td><td>Owner name &amp; mailing address from county records</td></tr><tr><td>History</td><td>Sales history, permits, assigned contractor contact info</td></tr><tr><td>Distress signals</td><td>Foreclosure case number, final judgment, sale date; lis pendens filings (MVP scope)</td></tr></table>
+  <p style="color:var(--muted);font-size:14.5px">Built for investors and wholesalers working Lee County — motivated-seller lists for outreach and investor meetings, refreshed from source. Ask for the current coverage window and a sample before you buy anything.</p></div>
+  <div class="side"><p class="spec">COVERAGE
+Lee County, FL (base)
+Charlotte County — next
+
+SOURCES
+County appraiser (LEEPa)
+Clerk foreclosure records
+
+DELIVERY
+CSV · Excel · SQLite
+Plain-text lists on request
+
+USE CASES
+Motivated-seller outreach
+Investor / REIA lists
+Contractor lead lists</p><p><a class="btn gold" href="/services/" data-route>How the pipeline is built →</a></p></div></div>
+  <div class="wide"><div><span class="tag hollow">Data · In build</span><h3>m3tacrawl</h3><p>The crawler built from the meta. Give it a domain and the dataset you want: it profiles the site, then generates the scraper from that profile — no hand-written scraper per site. It's the engine underneath the enriched data products above, and usage of the platform itself will be sold alongside them.</p><ul><li>Chainable by design: scrapers are nodes — source, scraper, transform, join, sink — composed into pipelines, so one scrape's output can feed the next</li><li>Self-enriching items: a scraped item can trigger a further scrape to enrich itself, instead of waiting for a separate job</li><li>Raw captures stored first, typed items flowing between nodes — when a site changes, only the broken node gets repaired</li><li>Two ways to buy: the data it produces, or usage of the platform to run your own pipelines</li></ul></div><div class="side"><p class="spec">STATUS
+In build — powering the
+Lee County data products
+
+HOW IT WORKS
+Domain + dataset in
+Site profile (the meta)
+Scraper generated from it
+
+ARCHITECTURE
+Typed items · Chainable nodes
+Reactive scrape triggers
+Cloudflare Workers / Queues / D1 / R2</p><p><a class="btn ghost" href="/services/" data-route>How the pipelines are built →</a></p></div></div>
+</section>

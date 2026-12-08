@@ -1,0 +1,33 @@
+
+(function(){
+  var list = document.getElementById('ghActivityList');
+  if(!list) return;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function fmt(iso){try{return new Date(iso).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});}catch(e){return '';}}
+  function describe(e){
+    var pl = e.payload || {};
+    if(e.type === 'PushEvent'){
+      var commits = pl.commits || [];
+      var msg = commits.length ? String(commits[commits.length-1].message || '').split('\n')[0] : 'Pushed to ' + String(pl.ref || '').replace('refs/heads/', '');
+      return {badge:'Push', desc: msg};
+    }
+    if(e.type === 'CreateEvent'){
+      return {badge:'Create', desc: pl.ref_type === 'branch' ? 'Created branch ' + pl.ref : 'Created ' + (pl.ref_type || 'repository')};
+    }
+    return null;
+  }
+  fetch('https://api.github.com/users/m3sys/events/public?per_page=8')
+    .then(function(r){ if(!r.ok) throw new Error('gh'); return r.json(); })
+    .then(function(events){
+      var rows = [];
+      for(var i = 0; i < events.length && rows.length < 5; i++){
+        var d = describe(events[i]);
+        if(!d) continue;
+        var repo = events[i].repo ? events[i].repo.name : '';
+        if(!repo) continue;
+        rows.push('<li><span class="gh-type">' + d.badge + '</span><span class="gh-main"><a href="https://github.com/' + esc(repo) + '" target="_blank" rel="noopener">' + esc(repo) + '</a> — ' + esc(d.desc) + '</span><span class="gh-when">' + fmt(events[i].created_at) + '</span></li>');
+      }
+      if(rows.length >= 3) list.innerHTML = rows.join('');
+    })
+    .catch(function(){});
+})();
