@@ -3,23 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<title>m3sys — Systems, Data & Software | Fort Myers, FL</title>
+<meta name="color-scheme" content="dark light">
+<title>m³ systems — Minimal, Modular, Meta Systems | Delivering automated systems that save your time and provide unique actionable insights</title>
 <meta name="description" content="m3sys builds data pipelines, automation and RAG systems in Fort Myers, FL. Products: Surface and Southwest Florida real estate enriched data.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://m3sys.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="m3sys">
-<meta property="og:title" content="m3sys — Systems, Data & Software | Fort Myers, FL">
+<meta property="og:title" content="m³ systems — Minimal, Modular, Meta Systems | Delivering automated systems that save your time and provide unique actionable insights">
 <meta property="og:description" content="m3sys builds data pipelines, automation and RAG systems in Fort Myers, FL. Products: Surface and Southwest Florida real estate enriched data.">
 <meta property="og:url" content="https://m3sys.org/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="m3sys — Systems, Data & Software | Fort Myers, FL">
+<meta name="twitter:title" content="m³ systems — Minimal, Modular, Meta Systems | Delivering automated systems that save your time and provide unique actionable insights">
 <meta name="twitter:description" content="m3sys builds data pipelines, automation and RAG systems in Fort Myers, FL. Products: Surface and Southwest Florida real estate enriched data.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Michroma&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('m3-theme');if(t==='light'){document.documentElement.setAttribute('data-theme','light')}}catch(e){}</script>
 <style>
 :root{--bg:#030303;--panel:#0a0a09;--line:#2b261c;--line-bright:#8a7346;--gold:#c9a86a;--gold2:#eed9a0;--teal:#7dd8cc;--text:#f4efe4;--muted:#b6ad9c;--dim:#8f887b}
 *{box-sizing:border-box}html{scroll-behavior:smooth}html,body{margin:0;padding:0;background:var(--bg);color:var(--text)}
@@ -174,11 +175,31 @@ footer b{color:var(--text)}footer a{color:var(--muted);text-decoration:none}foot
   .navlinks a.gh{border:1px solid var(--line);justify-content:center;margin-top:8px;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){.nav-toggle-bars span{transition:none}}
+
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--text);cursor:pointer;flex:none}
+.theme-toggle svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .ic-moon{display:none}
+html[data-theme="light"] .theme-toggle .ic-sun{display:none}
+html[data-theme="light"] .theme-toggle .ic-moon{display:block}
+html[data-theme="light"]{--bg:#f5efe1;--panel:#fdfaf0;--line:#ded2b8;--line-bright:#a68d4f;--gold:#9c7c2e;--gold2:#7c5f14;--teal:#0e7a6d;--text:#211a0e;--muted:#5f5747;--dim:#857c68}
+html[data-theme="light"] .vignette{background:radial-gradient(ellipse 90% 75% at 50% 45%,transparent 42%,rgba(122,100,50,.16) 100%),linear-gradient(180deg,rgba(122,100,50,.08),transparent 30%,transparent 72%,rgba(122,100,50,.13))}
+html[data-theme="light"] .topnav{background:rgba(246,240,226,.9)}
+html[data-theme="light"] .card{background:rgba(253,250,240,.94)}
+html[data-theme="light"] .mission,html[data-theme="light"] .contact{background:linear-gradient(135deg,#fdfaf0,#eee3c6 60%)}
+html[data-theme="light"] .modal-card{background:linear-gradient(135deg,#fffdf4,#f2e7cb 62%)}
+html[data-theme="light"] .modal-close{background:#f1e8cf}
+html[data-theme="light"] .nav-toggle{background:#f1e8cf}
+html[data-theme="light"] .contact-box textarea,html[data-theme="light"] .contact-box input,html[data-theme="light"] .contact-box select{background:#fffdf6}
+html[data-theme="light"] article.postbody{color:#2b2113}
+html[data-theme="light"] article.postbody p{color:#453a26}
+html[data-theme="light"] article.postbody code{background:#eee4c8}
+html[data-theme="light"] .deploy pre{background:#f3ecd9;color:#463b24}
+html[data-theme="light"] table.schema th{background:#eee4c8}
+html[data-theme="light"] .tag.hollow,html[data-theme="light"] .tag.subtag{border-color:var(--teal)}
 .home-hero{text-align:center;max-width:900px;margin:0 auto;padding:44px 0 4px;position:relative;z-index:2}
 .home-hero .k{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
 .home-hero h1{font-family:Michroma,Manrope,system-ui,sans-serif;font-weight:400;font-size:clamp(26px,4.4vw,44px);line-height:1.25;color:var(--text);margin:14px 0 16px}
-.home-hero h1 sup{font-size:.42em;color:var(--gold2);letter-spacing:0}
-.home-hero-sub{font-family:Michroma,Manrope,system-ui,sans-serif;font-size:clamp(15px,2.2vw,21px);letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);margin:0 0 18px}
+.home-hero h1 .m3{color:var(--gold2);white-space:nowrap}
 .home-hero-mission{color:var(--muted);font-size:clamp(15.5px,1.8vw,18px);line-height:1.65;max-width:760px;margin:0 auto}
 .home-hero-mission b{color:var(--text)}
 .home-hero-actions{display:flex;justify-content:center;margin-top:24px}
@@ -213,15 +234,16 @@ footer b{color:var(--text)}footer a{color:var(--muted);text-decoration:none}foot
           <a href="/products/" data-route data-nav="products">Products</a>
           <a href="/services/" data-route data-nav="services">Services</a>
           <a class="gh" href="https://github.com/m3sys" target="_blank" rel="noopener" aria-label="m3sys on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/></svg></a>
+        
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch between dark and light theme" title="Toggle theme"><svg class="ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><svg class="ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 1 10.4 4 7 7 0 0 0 20 13.6Z"/></svg></button>
         </nav>
 </header>
 <main id="top">
 <section class="page active" data-page="home">
   <div class="home-hero">
     <span class="k">m3sys · Fort Myers, Florida</span>
-    <h1>m<sup>3</sup> systems</h1>
-    <p class="home-hero-sub">Minimal, Modular, Meta Systems</p>
-    <p class="home-hero-mission">Delivering automated systems that save your time and provide unique actionable insights.</p>
+    <h1>Minimal Modular Meta Systems <span class="m3">(m3)</span></h1>
+    <p class="home-hero-mission">Creating <b>efficient</b>, <b>maintainable</b>, and <b>modular</b> software ecosystems that embody those three principles. The goal is to engineer highly efficient, easy to work on, automatically integrated and deployed software suites.</p>
     <div class="home-hero-actions"><a class="btn gold" href="/blog/">Read the blog →</a></div>
   </div>
   <p class="homefoot"><button type="button" class="inquiry-open" aria-haspopup="dialog" aria-controls="inquiryModal">Describe it — get a straight quote · Start an inquiry →</button></p>
@@ -245,8 +267,6 @@ footer b{color:var(--text)}footer a{color:var(--muted);text-decoration:none}foot
   <div class="foot-grid">
     <div class="foot-brand">
       <a class="foot-logo" href="/" data-route aria-label="m3sys — home"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><polygon points="60,6 107,33 107,87 60,114 13,87 13,33" stroke="#c9a86a" stroke-width="5"/><path d="M40 76 V42 L60 62 L80 42 V76" stroke="#f7ecc9" stroke-width="8" stroke-linejoin="round"/></svg><span aria-hidden="true">m<span class="brand-num">3</span>sys</span></a>
-      
-      <a class="social-btn" href="https://github.com/m3sys" target="_blank" rel="noopener" aria-label="m3sys on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/></svg></a>
     </div>
     <nav class="foot-col" aria-label="Site">
       <h4>Explore</h4>
@@ -321,7 +341,8 @@ function loop(t){draw(t||0);raf=requestAnimationFrame(loop);}
 window.addEventListener('resize',resize);resize();if(!reduced){raf=requestAnimationFrame(loop);}
 document.addEventListener('visibilitychange',function(){if(reduced)return;if(document.hidden){if(raf)cancelAnimationFrame(raf);raf=null;}else if(!raf){raf=requestAnimationFrame(loop);}});
 })();
-(function(){
+
+document.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('[data-theme-toggle]'):null;if(!b)return;var h=document.documentElement;if(h.getAttribute('data-theme')==='light'){h.removeAttribute('data-theme');try{localStorage.setItem('m3-theme','dark')}catch(_){}}else{h.setAttribute('data-theme','light');try{localStorage.setItem('m3-theme','light')}catch(_){}}});(function(){
   var list = document.getElementById('ghActivityList');
   if(!list) return;
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
