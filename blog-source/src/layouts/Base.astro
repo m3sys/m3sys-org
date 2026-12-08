@@ -40,7 +40,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       .brand svg{width:30px;height:30px;flex:none}
       .navlinks{display:flex;gap:4px;flex-wrap:wrap}
       .navlinks a{text-decoration:none;font-weight:700;font-size:13.5px;letter-spacing:.05em;text-transform:uppercase;padding:9px 13px;border:1px solid transparent;color:var(--muted)}
-      .navlinks a:hover{color:var(--gold2)}
+      .navlinks a:hover{color:var(--text);box-shadow:inset 0 -2px 0 var(--teal)}
+.navlinks a.gh:hover{box-shadow:none}
       .navlinks a.gh{border-color:var(--line);color:var(--text);display:inline-flex;align-items:center;justify-content:center;line-height:0}.gh svg{width:20px;height:20px;fill:currentColor}
       .nav-toggle{display:none;align-items:center;justify-content:center;gap:10px;min-width:48px;min-height:48px;padding:10px 12px;margin-left:auto;background:#0d0b07;border:1px solid var(--line-bright);border-radius:2px;color:var(--text);cursor:pointer;font-family:Manrope,system-ui,sans-serif;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
       .nav-toggle:hover{border-color:var(--gold2);color:var(--gold2)}
