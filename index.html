@@ -262,7 +262,15 @@ html[data-theme="light"] .social-btn:hover{background:#eef6f2}
 .pl-cog-hole{fill:var(--bg)}
 .pl-gear{transform-origin:0 0;animation:plspin 24s linear infinite}
 @keyframes plspin{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.pl-flow,.pl-pulse,.pl-gear{animation:none}}</style>
+@media(prefers-reduced-motion:reduce){.pl-flow,.pl-pulse,.pl-gear{animation:none}}
+.pl-live{fill:var(--teal);font-family:"IBM Plex Mono",monospace;font-size:11px;text-anchor:middle}
+.pl-packet{fill:var(--teal)}
+.pl-packet.hot{fill:var(--gold2)}
+.pl-ticker{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);margin:6px 0 0;min-height:1.4em}
+.pl-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-right:8px;animation:plblink 1.8s ease-in-out infinite}
+@keyframes plblink{0%,100%{opacity:1}50%{opacity:.25}}
+.pl-signal.flash{stroke:var(--gold2);stroke-width:3.5}
+@media(prefers-reduced-motion:reduce){.pl-dot{animation:none}}</style>
 </head>
 <body>
 <canvas id="geo" aria-hidden="true"></canvas>
@@ -300,11 +308,11 @@ html[data-theme="light"] .social-btn:hover{background:#eef6f2}
           <rect x="10" y="132" width="170" height="56" rx="3"/><text x="95" y="156" class="pl-t">Web data</text><text x="95" y="174" class="pl-s">listings · reviews · prices</text>
           <rect x="10" y="234" width="170" height="56" rx="3"/><text x="95" y="258" class="pl-t">Your systems</text><text x="95" y="276" class="pl-s">spreadsheets · CRM</text>
         </g>
-        <text x="95" y="16" class="pl-cap">MUNDANE DATA</text>
+        <text x="95" y="16" class="pl-cap">MUNDANE DATA · <tspan id="plClock"></tspan></text>
         <!-- flow into join -->
-        <path d="M180 58 C 240 58, 250 140, 300 152" class="pl-flow"/>
-        <path d="M180 160 L300 160" class="pl-flow"/>
-        <path d="M180 262 C 240 262, 250 180, 300 168" class="pl-flow"/>
+        <path id="plF1" d="M180 58 C 240 58, 250 140, 300 152" class="pl-flow"/>
+        <path id="plF2" d="M180 160 L300 160" class="pl-flow"/>
+        <path id="plF3" d="M180 262 C 240 262, 250 180, 300 168" class="pl-flow"/>
         <!-- join -->
         <g class="pl-box">
           <rect x="300" y="122" width="150" height="76" rx="3"/>
@@ -312,7 +320,7 @@ html[data-theme="light"] .social-btn:hover{background:#eef6f2}
           <text x="375" y="172" class="pl-t">+ cleaned</text>
           <text x="375" y="190" class="pl-s">one record, whole picture</text>
         </g>
-        <path d="M450 160 L520 160" class="pl-flow" marker-end="url(#arr)"/>
+        <path id="plF4" d="M450 160 L520 160" class="pl-flow" marker-end="url(#arr)"/>
         <!-- signal -->
         <circle cx="585" cy="160" r="58" class="pl-pulse"/>
         <circle cx="585" cy="160" r="46" class="pl-signal"/>
@@ -321,7 +329,8 @@ html[data-theme="light"] .social-btn:hover{background:#eef6f2}
         <text x="585" y="182" class="pl-sig-s">made here</text>
         <text x="585" y="238" class="pl-cap">absentee + equity + filing</text>
         <text x="585" y="254" class="pl-cap">= motivated seller</text>
-        <path d="M645 160 L700 160" class="pl-flow" marker-end="url(#arr)"/>
+        <text x="585" y="278" class="pl-live" id="plSigCount">signals today: 0</text>
+        <path id="plF5" d="M645 160 L700 160" class="pl-flow" marker-end="url(#arr)"/>
         <!-- cog -->
         <g class="pl-cog" transform="translate(745 160)">
           <g class="pl-gear">
@@ -335,14 +344,16 @@ html[data-theme="light"] .social-btn:hover{background:#eef6f2}
         <text x="745" y="238" class="pl-cap">AUTOMATION</text>
         <text x="745" y="254" class="pl-cap">MACHINE</text>
         <!-- outputs -->
-        <path d="M795 140 C 830 120, 835 105, 855 92" class="pl-flow" marker-end="url(#arr)"/>
-        <path d="M795 180 C 830 200, 835 215, 855 228" class="pl-flow" marker-end="url(#arr)"/>
+        <path id="plF6" d="M795 140 C 830 120, 835 105, 855 92" class="pl-flow" marker-end="url(#arr)"/>
+        <path id="plF7" d="M795 180 C 830 200, 835 215, 855 228" class="pl-flow" marker-end="url(#arr)"/>
         <g class="pl-box pl-out">
           <rect x="858" y="62" width="112" height="60" rx="3"/><text x="914" y="88" class="pl-t">Qualified</text><text x="914" y="106" class="pl-t">leads</text>
           <rect x="858" y="198" width="112" height="60" rx="3"/><text x="914" y="224" class="pl-t">Daily</text><text x="914" y="242" class="pl-t">operations</text>
         </g>
+              <g id="plPackets"></g>
       </svg>
       <figcaption>Separate, it's just records. Together, it's a signal — and the signal becomes a cog in your automation.</figcaption>
+      <p class="pl-ticker" aria-hidden="true"><span class="pl-dot"></span><span id="plTicker">watching the feeds…</span></p>
     </figure>
     <ul class="home-goals">
       <li>Effective and efficient</li>
@@ -479,6 +490,61 @@ document.addEventListener('click',function(e){var b=e.target.closest?e.target.cl
       if(rows.length >= 3) list.innerHTML = rows.join('');
     })
     .catch(function(){});
+})();
+
+(function(){
+  var svg=document.querySelector('.pipeline svg'); if(!svg) return;
+  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ticker=document.getElementById('plTicker'), clock=document.getElementById('plClock');
+  var sigCount=document.getElementById('plSigCount'), layer=document.getElementById('plPackets');
+  var signal=svg.querySelector('.pl-signal'), gear=svg.querySelector('.pl-gear');
+  function tickClock(){ if(clock) clock.textContent=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',second:'2-digit'}); }
+  tickClock(); setInterval(tickClock,1000);
+  var events=[
+    ['public records','lis pendens filed — Cape Coral'],['public records','permit issued — Fort Myers'],
+    ['public records','deed recorded — Lehigh Acres'],['public records','tax certificate sold — Lee County'],
+    ['web data','listing price dropped 8%'],['web data','new 5-star review posted'],
+    ['web data','competitor changed hours'],['your systems','spreadsheet row updated'],
+    ['your systems','CRM contact went quiet 90 days'],['public records','code violation opened'],
+    ['web data','job posting: office manager'],['your systems','invoice paid — 3 days early']
+  ];
+  var signals=0, ei=0;
+  function say(src,msg){ if(ticker) ticker.textContent=src+' · '+msg; }
+  var paths=['plF1','plF2','plF3'].map(function(id){return document.getElementById(id);});
+  var join=document.getElementById('plF4'), toCog=document.getElementById('plF5');
+  var outs=[document.getElementById('plF6'),document.getElementById('plF7')];
+  function packet(path,hot,dur,done){
+    if(reduced||!path){ if(done)done(); return; }
+    var c=document.createElementNS('http://www.w3.org/2000/svg','circle');
+    c.setAttribute('r',hot?4.5:3.2); c.setAttribute('class','pl-packet'+(hot?' hot':''));
+    layer.appendChild(c);
+    var len=path.getTotalLength(), t0=performance.now();
+    (function step(now){
+      var k=Math.min(1,(now-t0)/dur), pt=path.getPointAtLength(len*k);
+      c.setAttribute('cx',pt.x); c.setAttribute('cy',pt.y);
+      if(k<1) requestAnimationFrame(step); else { c.remove(); if(done)done(); }
+    })(t0);
+  }
+  function cycle(){
+    var e=events[ei%events.length]; ei++;
+    say(e[0],e[1]);
+    var src=e[0]==='public records'?0:(e[0]==='web data'?1:2);
+    packet(paths[src],false,1100,function(){
+      packet(join,false,650,function(){
+        var hot=Math.random()<0.45;
+        if(hot){
+          signals++; if(sigCount) sigCount.textContent='signals today: '+signals;
+          if(signal){ signal.classList.add('flash'); setTimeout(function(){signal.classList.remove('flash');},700); }
+          say('signal','absentee + equity + filing = motivated seller');
+          packet(toCog,true,650,function(){
+            packet(outs[signals%2],true,800,null);
+          });
+        }
+      });
+    });
+    setTimeout(cycle, 2400+Math.random()*2200);
+  }
+  if(!reduced) setTimeout(cycle,600); else say('live','feeds connected');
 })();</script>
 </body>
 </html>
