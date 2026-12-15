@@ -50,4 +50,4 @@ A better model will write better first drafts. It will still forget your archite
 
 That's the problem I'm now building my scraping platform to solve directly: generate the scraper once, with the structure baked in — raw capture, parse, validate, store, as separate stages every time — and when the site breaks, repair the one stage that broke instead of regenerating chaos. The speed was never the problem. Speed without structure is. And structure, it turns out, is still my job.
 
-*Code and projects: [github.com/m3sys](https://github.com/m3sys) · The pipeline this post is about powers the [Southwest Florida enriched dataset](https://m3sys.org/products/).*
+*Code and projects: [github.com/m3sys](https://github.com/m3sys) · The pipeline this post is about powers the [SWFL Weekly Parcel Sales Signals](https://m3sys.org/products/).*

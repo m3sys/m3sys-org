@@ -14,8 +14,7 @@
 
 ## Products
 - Surface: https://surface.m3sys.org
-- Data — SWFL Real Estate Enriched Data: https://m3sys.org/products/
-- m3tacrawl — scraping platform (in build): https://m3sys.org/products/
+- Data — SWFL Real Estate, Weekly Parcel Sales Signals: ranked motivated-seller parcels from Lee County public records (lis pendens, foreclosure and tax-deed auctions, absentee/entity ownership), matched to the parcel roll and delivered by email weekly. $99 one list / $79 per month; free sample on request. An online platform with customized alerting is in future plans. https://m3sys.org/products/
 
 ## About
 - About & Initiatives: https://m3sys.org/about/
