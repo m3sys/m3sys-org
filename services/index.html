@@ -222,6 +222,12 @@ footer a[href*="github.com"]{color:var(--muted)}
 footer a[href*="github.com"]:hover{color:var(--gold2)}
 .social-btn{color:var(--text)!important;border-color:var(--line-bright)}
 .social-btn:hover{color:var(--teal)!important;border-color:var(--teal)}
+
+footer{padding:20px 0 22px;margin-top:44px}
+.foot-row{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.foot-links{display:flex;gap:20px;flex-wrap:wrap}
+.foot-links a{font-size:14px;font-weight:600}
+.foot-place{font-size:12.5px;color:var(--dim)}
 </style>
 </head>
 <body>
@@ -389,32 +395,18 @@ customers search first</p></div></div>
 </main>
 
 <footer>
-  <div class="foot-grid">
-    <div class="foot-brand">
-      <a class="foot-logo" href="/" data-route aria-label="m3sys — home"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><polygon points="60,6 107,33 107,87 60,114 13,87 13,33" stroke="#c9a86a" stroke-width="5"/><path d="M40 76 V42 L60 62 L80 42 V76" stroke="#f7ecc9" stroke-width="8" stroke-linejoin="round"/></svg><span aria-hidden="true">m<span class="brand-num">3</span>sys</span></a>
-    </div>
-    <nav class="foot-col" aria-label="Site">
-      <h4>Explore</h4>
-      <ul>
-        <li><a href="/" data-route>Home</a></li>
-        <li><a href="/services/" data-route>Services</a></li>
-        <li><a href="/products/" data-route>Products</a></li>
-        <li><a href="/about/" data-route>About</a></li>
-        <li><a href="/blog/">Blog</a></li>
-        
-      </ul>
+  <div class="foot-row">
+    <a class="foot-logo" href="/" data-route aria-label="m3sys — home"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><polygon points="60,6 107,33 107,87 60,114 13,87 13,33" stroke="#c9a86a" stroke-width="5"/><path d="M40 76 V42 L60 62 L80 42 V76" stroke="#f7ecc9" stroke-width="8" stroke-linejoin="round"/></svg><span aria-hidden="true">m<span class="brand-num">3</span>sys</span></a>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="/" data-route>Home</a>
+      <a href="/services/" data-route>Services</a>
+      <a href="/products/" data-route>Products</a>
+      <a href="/about/" data-route>About</a>
+      <a href="/blog/">Blog</a>
+      <a href="https://github.com/m3sys" target="_blank" rel="noopener">GitHub</a>
     </nav>
-    <nav class="foot-col" aria-label="Products">
-      <h4>Products</h4>
-      <ul>
-        <li><a href="https://surface.m3sys.org" target="_blank" rel="noopener">Surface ↗</a></li>
-        <li><a href="/products/" data-route>SWFL Real Estate Data</a></li>
-        <li><a href="/products/" data-route>m3tacrawl</a></li>
-        <li><a href="https://github.com/m3sys" target="_blank" rel="noopener">GitHub — github.com/m3sys ↗</a></li>
-      </ul>
-    </nav>
+    <span class="foot-place">m3sys — Fort Myers, Florida</span>
   </div>
-  <div class="foot-bottom"><span><b>m3sys</b> — Fort Myers, Florida</span><span>Data pipelines · Full-stack · Automation · APIs · RAG &amp; ML</span><span><a href="/services/" data-route>Start a project →</a></span></div>
 </footer>
 </div>
 <script>
