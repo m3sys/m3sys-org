@@ -280,7 +280,11 @@ html[data-theme="light"] .social-btn:hover{background:#eef6f2}
 @media(prefers-reduced-motion:reduce){.pl-money.show{animation:none;opacity:0}}
 .gh-pill{color:var(--teal);border-color:var(--teal)}
 .gh-pill:hover{color:var(--teal);border-color:var(--teal)}
-.gh-main a,.gh-activity-note a{color:var(--teal)}</style>
+.gh-main a,.gh-activity-note a{color:var(--teal)}
+.pl-bin{fill:var(--panel);stroke:var(--gold);stroke-width:1.6}
+.pl-bin-t{fill:var(--gold2);font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:14px;text-anchor:middle}
+.pl-bill{fill:#2e7d5b;stroke:#9fd8bb;stroke-width:.8}
+.pl-bill-t{fill:#eafff2;font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:10px;text-anchor:middle}</style>
 </head>
 <body>
 <canvas id="geo" aria-hidden="true"></canvas>
@@ -361,7 +365,17 @@ html[data-theme="light"] .social-btn:hover{background:#eef6f2}
           <rect x="858" y="62" width="112" height="60" rx="3"/><text x="914" y="88" class="pl-t">Qualified</text><text x="914" y="106" class="pl-t">leads</text>
           <rect x="858" y="198" width="112" height="60" rx="3"/><text x="914" y="224" class="pl-t">Daily</text><text x="914" y="242" class="pl-t">operations</text>
         </g>
-              <g id="plPackets"></g>
+              <!-- money bin -->
+        <g id="plBin">
+          <g id="plPile">
+            <rect x="705" y="288" width="34" height="15" rx="1" class="pl-bill" transform="rotate(-8 722 295)"/>
+            <rect x="738" y="286" width="34" height="15" rx="1" class="pl-bill" transform="rotate(6 755 293)"/>
+            <rect x="722" y="280" width="34" height="15" rx="1" class="pl-bill" transform="rotate(-3 739 287)"/>
+          </g>
+          <path d="M695 292 L795 292 L785 318 L705 318 Z" class="pl-bin"/>
+          <text x="745" y="311" class="pl-bin-t">$</text>
+        </g>
+        <g id="plPackets"></g>
       </svg>
       <figcaption>Separate, it's just records. Together, it's a signal — and the signal becomes a cog in your automation.</figcaption>
       <p class="pl-ticker" aria-hidden="true"><span class="pl-dot"></span><span id="plTicker">watching the feeds…</span></p>
@@ -557,6 +571,40 @@ document.addEventListener('click',function(e){var b=e.target.closest?e.target.cl
     })(t0);
     setTimeout(chaos, 500+Math.random()*900);
   }
+
+  var pile=document.getElementById('plPile'), pileN=3;
+  function dropBill(){
+    if(reduced) return;
+    var g=document.createElementNS('http://www.w3.org/2000/svg','g');
+    var r=document.createElementNS('http://www.w3.org/2000/svg','rect');
+    r.setAttribute('x',-17); r.setAttribute('y',-7.5); r.setAttribute('width',34); r.setAttribute('height',15);
+    r.setAttribute('rx',1); r.setAttribute('class','pl-bill');
+    var tx=document.createElementNS('http://www.w3.org/2000/svg','text');
+    tx.setAttribute('y',3.5); tx.setAttribute('class','pl-bill-t'); tx.textContent='$';
+    g.appendChild(r); g.appendChild(tx); layer.appendChild(g);
+    // spit out of the cog, arc up, drop into the bin
+    var x0=745,y0=160,x1=745+(Math.random()*50-25),y1=92,x2=722+(Math.random()*46),y2=284;
+    var t0=performance.now(), dur=1250, spin=(Math.random()*160-80);
+    (function step(now){
+      var k=Math.min(1,(now-t0)/dur);
+      var x=(1-k)*(1-k)*x0+2*(1-k)*k*x1+k*k*x2;
+      var y=(1-k)*(1-k)*y0+2*(1-k)*k*y1+k*k*y2;
+      g.setAttribute('transform','translate('+x+' '+y+') rotate('+(spin*k)+')');
+      if(k<1) requestAnimationFrame(step);
+      else{
+        g.remove();
+        if(pile && pileN<14){
+          pileN++;
+          var b=document.createElementNS('http://www.w3.org/2000/svg','rect');
+          b.setAttribute('x',704+Math.random()*48); b.setAttribute('y',292-pileN*1.6);
+          b.setAttribute('width',34); b.setAttribute('height',15); b.setAttribute('rx',1);
+          b.setAttribute('class','pl-bill');
+          b.setAttribute('transform','rotate('+(Math.random()*16-8)+' 745 290)');
+          pile.appendChild(b);
+        }
+      }
+    })(t0);
+  }
   function cycle(){
     var st=stories[si%stories.length]; si++;
     // 1. real-world event happens
@@ -573,7 +621,7 @@ document.addEventListener('click',function(e){var b=e.target.closest?e.target.cl
         say('3 · signal verified', st.signal+' — $$$$');
         if(signal){ signal.classList.add('flash'); setTimeout(function(){signal.classList.remove('flash');},900); }
         if(money){ money.classList.remove('show'); void money.getBBox; money.classList.add('show'); }
-        packet(toCog,true,700,function(){ packet(outs[signals%2],true,850,null); });
+        packet(toCog,true,700,function(){ dropBill(); packet(outs[signals%2],true,850,null); });
       });
     });
     setTimeout(cycle, 4200+Math.random()*1800);
