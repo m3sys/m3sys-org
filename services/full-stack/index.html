@@ -36,7 +36,7 @@ a{color:inherit}
 button.btn{cursor:pointer;font-family:inherit}.actions{display:flex;gap:12px;flex-wrap:wrap}
 code{font-family:"IBM Plex Mono",monospace;font-size:.9em}
 body.is-home .topnav{display:none}
-.topnav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(201,168,106,.22);background:transparent;flex-wrap:wrap}
+.topnav{position:relative;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(201,168,106,.22);background:transparent;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Michroma,Manrope,system-ui,sans-serif;font-weight:400;letter-spacing:.03em;font-size:17px;line-height:1;color:var(--text);white-space:nowrap}
 .brand .brand-num,.foot-logo .brand-num{color:var(--gold2)}
 .brand svg{width:30px;height:30px;flex:none}
@@ -165,7 +165,7 @@ footer b{color:var(--text)}footer a{color:var(--muted);text-decoration:none}foot
 @media (max-width:640px){.wrap{padding:0 16px}.contact{padding:26px 20px}.navlinks a{padding:8px 9px;font-size:12px}}
 @media (max-width:900px){
   body.is-home .topnav{display:flex}
-  .topnav{position:sticky;top:0;z-index:30}
+  .topnav{position:relative;z-index:30}
   .topnav{flex-wrap:wrap;align-items:center;row-gap:0}
   .nav-toggle{display:inline-flex}
   .navlinks{display:none;width:100%;flex-direction:column;flex-wrap:nowrap;gap:0;padding:10px 0 6px;margin-top:12px;border-top:1px solid rgba(201,168,106,.22)}
