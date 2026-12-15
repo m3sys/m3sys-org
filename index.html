@@ -36,7 +36,7 @@ a{color:inherit}
 button.btn{cursor:pointer;font-family:inherit}.actions{display:flex;gap:12px;flex-wrap:wrap}
 code{font-family:"IBM Plex Mono",monospace;font-size:.9em}
 body.is-home .topnav{display:none}
-.topnav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(201,168,106,.22);background:var(--bg);flex-wrap:wrap}
+.topnav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(201,168,106,.22);background:transparent;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Michroma,Manrope,system-ui,sans-serif;font-weight:400;letter-spacing:.03em;font-size:17px;line-height:1;color:var(--text);white-space:nowrap}
 .brand .brand-num,.foot-logo .brand-num{color:var(--gold2)}
 .brand svg{width:30px;height:30px;flex:none}
@@ -184,7 +184,7 @@ html[data-theme="light"] .theme-toggle .ic-sun{display:none}
 html[data-theme="light"] .theme-toggle .ic-moon{display:block}
 html[data-theme="light"]{--bg:#f5efe1;--panel:#fdfaf0;--line:#ded2b8;--line-bright:#a68d4f;--gold:#9c7c2e;--gold2:#7c5f14;--teal:#0e7a6d;--text:#211a0e;--muted:#5f5747;--dim:#857c68}
 html[data-theme="light"] .vignette{background:radial-gradient(ellipse 90% 75% at 50% 45%,transparent 42%,rgba(122,100,50,.16) 100%),linear-gradient(180deg,rgba(122,100,50,.08),transparent 30%,transparent 72%,rgba(122,100,50,.13))}
-html[data-theme="light"] .topnav{background:var(--bg)}
+html[data-theme="light"] .topnav{background:transparent}
 html[data-theme="light"] .card{background:rgba(253,250,240,.94)}
 html[data-theme="light"] .mission,html[data-theme="light"] .contact{background:linear-gradient(135deg,#fdfaf0,#eee3c6 60%)}
 html[data-theme="light"] .modal-card{background:linear-gradient(135deg,#fffdf4,#f2e7cb 62%)}
@@ -213,6 +213,9 @@ footer a[href*="github.com"]{color:var(--teal)}
 .social-btn:hover{color:var(--teal)!important;border-color:var(--teal)}
 html[data-theme="light"] .social-btn{background:#fdfaf0}
 html[data-theme="light"] .social-btn:hover{background:#eef6f2}
+
+.gh-pill,.social-btn,.navlinks a.gh{background:transparent!important}
+html[data-theme="light"] .gh-pill,html[data-theme="light"] .social-btn{background:transparent!important}
 .home-hero{text-align:center;max-width:900px;margin:0 auto;padding:44px 0 4px;position:relative;z-index:2}
 .home-hero .k{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
 .home-hero h1{font-family:Michroma,Manrope,system-ui,sans-serif;font-weight:400;font-size:clamp(21px,5.6vw,44px);line-height:1.3;color:var(--text);margin:14px 0 18px;overflow-wrap:break-word}
