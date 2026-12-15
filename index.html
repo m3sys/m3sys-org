@@ -300,7 +300,13 @@ html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
 .gh-main a{color:var(--text)}
 .gh-main a:hover{color:var(--teal)}
 .gh-activity-note a{color:var(--text)}
-.gh-activity-note a:hover{color:var(--teal)}</style>
+.gh-activity-note a:hover{color:var(--teal)}
+.pl-t{font-size:16.5px}
+.pl-s{font-size:11.5px;font-family:Manrope,system-ui,sans-serif}
+.pl-cap{font-size:11.5px;letter-spacing:.06em}
+.pl-step{fill:var(--gold2);font-family:Manrope,system-ui,sans-serif;font-weight:800;font-size:14px;text-anchor:middle}
+.pl-sig-s{font-size:12.5px}
+.pl-ticker{font-size:13.5px;font-family:Manrope,system-ui,sans-serif}</style>
 </head>
 <body>
 <canvas id="geo" aria-hidden="true"></canvas>
@@ -324,18 +330,18 @@ html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
   <div class="home-hero">
     <h1>Minimal Modular Meta Systems <span class="m3">(m3)</span></h1>
     <p class="home-hero-value">Converting data into actionable business signals</p>
-    <figure class="pipeline" aria-label="Diagram: mundane data from public records, the web, and your own systems is matched and cleaned; together it reveals a signal that money can be made, which feeds an automation machine producing qualified leads and daily operations.">
+    <figure class="pipeline" aria-label="Diagram: mundane data from public records, the web, and your own systems is matched and cleaned; together it reveals a signal that money can be made, which feeds an automation machine producing qualified customers and daily for you.">
       <svg viewBox="0 0 980 320" role="img" aria-hidden="true">
         <defs>
           <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arr-head"/></marker>
         </defs>
         <!-- sources -->
         <g class="pl-box">
-          <rect id="plSrc0" x="10" y="30" width="170" height="56" rx="3"/><text x="95" y="54" class="pl-t">Public records</text><text x="95" y="72" class="pl-s">filings · permits · sales</text>
-          <rect id="plSrc1" x="10" y="132" width="170" height="56" rx="3"/><text x="95" y="156" class="pl-t">Web data</text><text x="95" y="174" class="pl-s">listings · reviews · prices</text>
-          <rect id="plSrc2" x="10" y="234" width="170" height="56" rx="3"/><text x="95" y="258" class="pl-t">Your systems</text><text x="95" y="276" class="pl-s">spreadsheets · CRM</text>
+          <rect id="plSrc0" x="10" y="30" width="170" height="56" rx="3"/><text x="95" y="54" class="pl-t">County &amp; court records</text><text x="95" y="72" class="pl-s">filings, permits, sales</text>
+          <rect id="plSrc1" x="10" y="132" width="170" height="56" rx="3"/><text x="95" y="156" class="pl-t">The web</text><text x="95" y="174" class="pl-s">listings, reviews, prices</text>
+          <rect id="plSrc2" x="10" y="234" width="170" height="56" rx="3"/><text x="95" y="258" class="pl-t">Your own files</text><text x="95" y="276" class="pl-s">spreadsheets, customer list</text>
         </g>
-        <text x="95" y="16" class="pl-cap">MUNDANE DATA · <tspan id="plClock"></tspan></text>
+        <text x="95" y="16" class="pl-cap">EVERYDAY DATA · <tspan id="plClock"></tspan></text>
         <!-- flow into join -->
         <path id="plF1" d="M180 58 C 240 58, 250 140, 300 152" class="pl-flow"/>
         <path id="plF2" d="M180 160 L300 160" class="pl-flow"/>
@@ -343,20 +349,20 @@ html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
         <!-- join -->
         <g class="pl-box">
           <rect id="plJoin" x="300" y="122" width="150" height="76" rx="3"/>
-          <text x="375" y="154" class="pl-t">Matched</text>
-          <text x="375" y="172" class="pl-t">+ cleaned</text>
-          <text x="375" y="190" class="pl-s">one record, whole picture</text>
+          <text x="375" y="154" class="pl-t">We connect</text>
+          <text x="375" y="172" class="pl-t">the dots</text>
+          <text x="375" y="190" class="pl-s">pieces become one picture</text>
         </g>
         <path id="plF4" d="M450 160 L520 160" class="pl-flow" marker-end="url(#arr)"/>
         <!-- signal -->
         <circle cx="585" cy="160" r="58" class="pl-pulse"/>
         <circle cx="585" cy="160" r="46" class="pl-signal"/>
         <text x="585" y="150" class="pl-sig-t">SIGNAL</text>
-        <text x="585" y="168" class="pl-sig-s">money to be</text>
-        <text x="585" y="182" class="pl-sig-s">made here</text>
+        <text x="585" y="168" class="pl-sig-s">someone is ready</text>
+        <text x="585" y="182" class="pl-sig-s">to buy</text>
         <text x="585" y="112" class="pl-money" id="plMoney">$$$$</text>
-        <text x="585" y="238" class="pl-cap">absentee + equity + filing</text>
-        <text x="585" y="254" class="pl-cap">= motivated seller</text>
+        <text x="585" y="238" class="pl-cap">example: owner moved away</text>
+        <text x="585" y="254" class="pl-cap">+ owes money on the house</text>
         <text x="585" y="278" class="pl-live" id="plSigCount">signals today: 0</text>
         <path id="plF5" d="M645 160 L700 160" class="pl-flow" marker-end="url(#arr)"/>
         <!-- cog -->
@@ -369,14 +375,14 @@ html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
             <circle r="38"/><circle r="15" class="pl-cog-hole"/>
           </g>
         </g>
-        <text x="745" y="238" class="pl-cap">AUTOMATION</text>
-        <text x="745" y="254" class="pl-cap">MACHINE</text>
+        <text x="745" y="238" class="pl-cap">RUNS ITSELF,</text>
+        <text x="745" y="254" class="pl-cap">EVERY DAY</text>
         <!-- outputs -->
         <path id="plF6" d="M795 140 C 830 120, 835 105, 855 92" class="pl-flow" marker-end="url(#arr)"/>
         <path id="plF7" d="M795 180 C 830 200, 835 215, 855 228" class="pl-flow" marker-end="url(#arr)"/>
         <g class="pl-box pl-out">
-          <rect x="858" y="62" width="112" height="60" rx="3"/><text x="914" y="88" class="pl-t">Qualified</text><text x="914" y="106" class="pl-t">leads</text>
-          <rect x="858" y="198" width="112" height="60" rx="3"/><text x="914" y="224" class="pl-t">Daily</text><text x="914" y="242" class="pl-t">operations</text>
+          <rect x="858" y="62" width="112" height="60" rx="3"/><text x="914" y="88" class="pl-t">New</text><text x="914" y="106" class="pl-t">customers</text>
+          <rect x="858" y="198" width="112" height="60" rx="3"/><text x="914" y="224" class="pl-t">Work done</text><text x="914" y="242" class="pl-t">for you</text>
         </g>
               <!-- money bin -->
         <g id="plBin">
@@ -388,6 +394,9 @@ html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
           <path d="M695 292 L795 292 L785 318 L705 318 Z" class="pl-bin"/>
           <text x="745" y="311" class="pl-bin-t">$</text>
         </g>
+        <text x="95" y="312" class="pl-step">1 · Something happens</text>
+        <text x="480" y="312" class="pl-step">2 · We spot the pattern</text>
+        <text x="860" y="312" class="pl-step">3 · You make money</text>
         <g id="plPackets"></g>
       </svg>
       <p class="pl-ticker" aria-hidden="true"><span class="pl-dot"></span><span id="plTicker">watching the feeds…</span></p>
@@ -518,14 +527,14 @@ document.addEventListener('click',function(e){var b=e.target.closest?e.target.cl
   tickClock(); setInterval(tickClock,1000);
   // each story: real-world event -> pieces it gets matched with -> verified signal
   var stories=[
-    {src:0,event:'lis pendens filed — Cape Coral',match:'filing + absentee owner + $80k equity',signal:'motivated seller'},
-    {src:0,event:'permit issued — Fort Myers',match:'permit + contractor + new roof next door',signal:'neighbor about to renovate'},
-    {src:1,event:'listing price dropped 8%',match:'price drop + 120 days listed + vacant',signal:'seller ready to deal'},
-    {src:2,event:'CRM contact went quiet 90 days',match:'silence + lease expiring + hiring post',signal:'account about to churn'},
-    {src:0,event:'code violation opened',match:'violation + out-of-state owner + no homestead',signal:'tired landlord'},
-    {src:1,event:'new 5-star review posted',match:'review + no website + busy weekends',signal:'shop ready to grow'},
-    {src:0,event:'deed recorded — Lehigh Acres',match:'sale + cash buyer + LLC formed same week',signal:'investor buying the block'},
-    {src:2,event:'invoice paid 3 days early',match:'early pay + growing orders + new location',signal:'customer ready to expand'}
+    {src:0,event:'a homeowner gets a foreclosure notice',match:'owner moved away + owes money on the house',signal:'a seller who needs to sell fast'},
+    {src:0,event:'a building permit is issued',match:'permit + contractor hired + neighbors watching',signal:'neighbors about to renovate too'},
+    {src:1,event:'a house price drops 8%',match:'price drop + listed 4 months + sitting empty',signal:'a seller ready to make a deal'},
+    {src:2,event:'a customer goes quiet for 90 days',match:'silence + contract ending + they are hiring',signal:'a customer about to leave'},
+    {src:0,event:'a code violation is opened',match:'violation + owner lives out of state',signal:'a tired landlord ready to sell'},
+    {src:1,event:'a shop gets a glowing review',match:'great reviews + no website + busy weekends',signal:'a shop ready to grow'},
+    {src:0,event:'a house sale is recorded',match:'cash sale + new company formed same week',signal:'an investor buying up the block'},
+    {src:2,event:'a customer pays early',match:'early payment + bigger orders + new location',signal:'a customer ready to expand'}
   ];
   var signals=0, si=0;
   function say(stage,msg){ if(ticker) ticker.textContent=stage+' · '+msg; }
@@ -598,17 +607,17 @@ document.addEventListener('click',function(e){var b=e.target.closest?e.target.cl
   function cycle(){
     var st=stories[si%stories.length]; si++;
     // 1. real-world event happens
-    say('1 · real-world event', st.event);
+    say('1 · Something happens:', st.event);
     var box=srcBoxes[st.src];
     if(box){ box.classList.add('event'); setTimeout(function(){box.classList.remove('event');},1400); }
     packet(paths[st.src],false,1200,function(){
       // 2. data point spotted and matched with other data
-      say('2 · matched', st.match);
+      say('2 · We connect the dots:', st.match);
       if(joinBox){ joinBox.classList.add('matched'); setTimeout(function(){joinBox.classList.remove('matched');},1500); }
       packet(join,false,700,function(){
         // 3. signal verified — money
         signals++; if(sigCount) sigCount.textContent='signals today: '+signals;
-        say('3 · signal verified', st.signal+' — $$$$');
+        say('3 · Signal:', st.signal+' — $$$$');
         if(signal){ signal.classList.add('flash'); setTimeout(function(){signal.classList.remove('flash');},900); }
         if(money){ money.classList.remove('show'); void money.getBBox; money.classList.add('show'); }
         packet(toCog,true,700,function(){ dropBill(); packet(outs[signals%2],true,850,null); });
