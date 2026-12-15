@@ -241,7 +241,28 @@ html[data-theme="light"] .social-btn:hover{background:#eef6f2}
 .gh-main a:hover{text-decoration:underline}
 .gh-when{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--dim);white-space:nowrap}
 .gh-activity-note{color:var(--dim);font-size:13px;margin:12px 0 0}
-.gh-activity-note a{color:var(--gold2);font-weight:700;text-decoration:none}</style>
+.gh-activity-note a{color:var(--gold2);font-weight:700;text-decoration:none}
+.pipeline{max-width:980px;margin:34px auto 0;padding:0}
+.pipeline svg{width:100%;height:auto;display:block}
+.pipeline figcaption{color:var(--muted);font-size:14.5px;margin-top:10px}
+.pl-box rect{fill:var(--panel);stroke:var(--line-bright);stroke-width:1}
+.pl-out rect{stroke:var(--teal)}
+.pl-t{fill:var(--text);font-family:Manrope,system-ui,sans-serif;font-weight:800;font-size:15px;text-anchor:middle}
+.pl-s{fill:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:10.5px;text-anchor:middle}
+.pl-cap{fill:var(--dim);font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-anchor:middle}
+.pl-flow{fill:none;stroke:var(--teal);stroke-width:1.6;stroke-dasharray:5 5;opacity:.75;animation:pldash 1.6s linear infinite}
+.arr-head{fill:var(--teal)}
+@keyframes pldash{to{stroke-dashoffset:-10}}
+.pl-signal{fill:var(--panel);stroke:var(--gold);stroke-width:2}
+.pl-pulse{fill:none;stroke:var(--gold);stroke-width:1.4;opacity:.55;transform-origin:585px 160px;animation:plpulse 2.6s ease-out infinite}
+@keyframes plpulse{0%{transform:scale(.82);opacity:.6}100%{transform:scale(1.18);opacity:0}}
+.pl-sig-t{fill:var(--gold2);font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:14px;letter-spacing:.18em;text-anchor:middle}
+.pl-sig-s{fill:var(--muted);font-family:Manrope,system-ui,sans-serif;font-size:11.5px;text-anchor:middle}
+.pl-gear rect,.pl-gear circle{fill:var(--panel);stroke:var(--teal);stroke-width:1.6}
+.pl-cog-hole{fill:var(--bg)}
+.pl-gear{transform-origin:0 0;animation:plspin 24s linear infinite}
+@keyframes plspin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.pl-flow,.pl-pulse,.pl-gear{animation:none}}</style>
 </head>
 <body>
 <canvas id="geo" aria-hidden="true"></canvas>
@@ -268,6 +289,61 @@ html[data-theme="light"] .social-btn:hover{background:#eef6f2}
     <p class="home-hero-value">We turn public web data into ready-to-use customer lists.</p>
     <p class="home-hero-sub">Tell us who you want to reach. We find them, clean the list, and deliver it how you want it — ready to call, email, or load into your system.</p>
     <p class="home-hero-eco">Your tools, talking to each other — leads, spreadsheets, and your customer system in sync, not copied by hand between five tabs.</p>
+    <figure class="pipeline" aria-label="Diagram: mundane data from public records, the web, and your own systems is matched and cleaned; together it reveals a signal that money can be made, which feeds an automation machine producing qualified leads and daily operations.">
+      <svg viewBox="0 0 980 320" role="img" aria-hidden="true">
+        <defs>
+          <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arr-head"/></marker>
+        </defs>
+        <!-- sources -->
+        <g class="pl-box">
+          <rect x="10" y="30" width="170" height="56" rx="3"/><text x="95" y="54" class="pl-t">Public records</text><text x="95" y="72" class="pl-s">filings · permits · sales</text>
+          <rect x="10" y="132" width="170" height="56" rx="3"/><text x="95" y="156" class="pl-t">Web data</text><text x="95" y="174" class="pl-s">listings · reviews · prices</text>
+          <rect x="10" y="234" width="170" height="56" rx="3"/><text x="95" y="258" class="pl-t">Your systems</text><text x="95" y="276" class="pl-s">spreadsheets · CRM</text>
+        </g>
+        <text x="95" y="16" class="pl-cap">MUNDANE DATA</text>
+        <!-- flow into join -->
+        <path d="M180 58 C 240 58, 250 140, 300 152" class="pl-flow"/>
+        <path d="M180 160 L300 160" class="pl-flow"/>
+        <path d="M180 262 C 240 262, 250 180, 300 168" class="pl-flow"/>
+        <!-- join -->
+        <g class="pl-box">
+          <rect x="300" y="122" width="150" height="76" rx="3"/>
+          <text x="375" y="154" class="pl-t">Matched</text>
+          <text x="375" y="172" class="pl-t">+ cleaned</text>
+          <text x="375" y="190" class="pl-s">one record, whole picture</text>
+        </g>
+        <path d="M450 160 L520 160" class="pl-flow" marker-end="url(#arr)"/>
+        <!-- signal -->
+        <circle cx="585" cy="160" r="58" class="pl-pulse"/>
+        <circle cx="585" cy="160" r="46" class="pl-signal"/>
+        <text x="585" y="150" class="pl-sig-t">SIGNAL</text>
+        <text x="585" y="168" class="pl-sig-s">money to be</text>
+        <text x="585" y="182" class="pl-sig-s">made here</text>
+        <text x="585" y="238" class="pl-cap">absentee + equity + filing</text>
+        <text x="585" y="254" class="pl-cap">= motivated seller</text>
+        <path d="M645 160 L700 160" class="pl-flow" marker-end="url(#arr)"/>
+        <!-- cog -->
+        <g class="pl-cog" transform="translate(745 160)">
+          <g class="pl-gear">
+            <rect x="-7" y="-52" width="14" height="20" rx="2"/><rect x="-7" y="-52" width="14" height="20" rx="2" transform="rotate(45)"/>
+            <rect x="-7" y="-52" width="14" height="20" rx="2" transform="rotate(90)"/><rect x="-7" y="-52" width="14" height="20" rx="2" transform="rotate(135)"/>
+            <rect x="-7" y="-52" width="14" height="20" rx="2" transform="rotate(180)"/><rect x="-7" y="-52" width="14" height="20" rx="2" transform="rotate(225)"/>
+            <rect x="-7" y="-52" width="14" height="20" rx="2" transform="rotate(270)"/><rect x="-7" y="-52" width="14" height="20" rx="2" transform="rotate(315)"/>
+            <circle r="38"/><circle r="15" class="pl-cog-hole"/>
+          </g>
+        </g>
+        <text x="745" y="238" class="pl-cap">AUTOMATION</text>
+        <text x="745" y="254" class="pl-cap">MACHINE</text>
+        <!-- outputs -->
+        <path d="M795 140 C 830 120, 835 105, 855 92" class="pl-flow" marker-end="url(#arr)"/>
+        <path d="M795 180 C 830 200, 835 215, 855 228" class="pl-flow" marker-end="url(#arr)"/>
+        <g class="pl-box pl-out">
+          <rect x="858" y="62" width="112" height="60" rx="3"/><text x="914" y="88" class="pl-t">Qualified</text><text x="914" y="106" class="pl-t">leads</text>
+          <rect x="858" y="198" width="112" height="60" rx="3"/><text x="914" y="224" class="pl-t">Daily</text><text x="914" y="242" class="pl-t">operations</text>
+        </g>
+      </svg>
+      <figcaption>Separate, it's just records. Together, it's a signal — and the signal becomes a cog in your automation.</figcaption>
+    </figure>
     <ul class="home-goals">
       <li>Effective and efficient</li>
       <li>Simple to change — updates, adjustments, and changes made straightforward</li>
