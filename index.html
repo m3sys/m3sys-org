@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
 <title>m³ systems — Minimal, Modular, Meta Systems | Creating actionable business signals from mundane data</title>
-<meta name="description" content="m3sys builds data pipelines, automation and RAG systems in Fort Myers, FL. Products: Surface and SWFL weekly parcel sales signals by email.">
+<meta name="description" content="m3sys builds data pipelines, automation and RAG systems in Fort Myers, FL. Products: Surface and Southwest Florida real estate enriched data.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://m3sys.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="m3sys">
 <meta property="og:title" content="m³ systems — Minimal, Modular, Meta Systems | Creating actionable business signals from mundane data">
-<meta property="og:description" content="m3sys builds data pipelines, automation and RAG systems in Fort Myers, FL. Products: Surface and SWFL weekly parcel sales signals by email.">
+<meta property="og:description" content="m3sys builds data pipelines, automation and RAG systems in Fort Myers, FL. Products: Surface and Southwest Florida real estate enriched data.">
 <meta property="og:url" content="https://m3sys.org/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="m³ systems — Minimal, Modular, Meta Systems | Creating actionable business signals from mundane data">
-<meta name="twitter:description" content="m3sys builds data pipelines, automation and RAG systems in Fort Myers, FL. Products: Surface and SWFL weekly parcel sales signals by email.">
+<meta name="twitter:description" content="m3sys builds data pipelines, automation and RAG systems in Fort Myers, FL. Products: Surface and Southwest Florida real estate enriched data.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -320,7 +320,36 @@ html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
 .pl-burst-t{fill:#b98a1e;font-family:Manrope,system-ui,sans-serif;font-weight:900;font-size:34px;text-anchor:middle}
 #burstStar{transform-origin:0 0}
 #gavelArm{transform-origin:34px 26px}
-#sign{transform-origin:88px 70px}</style>
+#sign{transform-origin:88px 70px}
+
+.aq-stone{fill:none;stroke:var(--line-bright);stroke-width:5}
+.aq-reservoir{fill:rgba(125,216,204,.16)}
+.aq-surface{fill:none;stroke:var(--teal);stroke-width:2.4;opacity:.85}
+.aq-raw circle,.aq-raw rect{fill:var(--dim);opacity:.75}
+.aq-channel-top,.aq-channel-bot{stroke:var(--line-bright);stroke-width:5;fill:none}
+.aq-stream{stroke:url(#aqWater);stroke-width:9;fill:none;opacity:.5}
+.aq-stream2{stroke:var(--teal);stroke-width:2.6;stroke-dasharray:3 14;opacity:.95;animation:aqflow 1.1s linear infinite}
+@keyframes aqflow{to{stroke-dashoffset:-17}}
+.aq-w1{stop-color:#7dd8cc}.aq-w2{stop-color:#7dd8cc}.aq-w3{stop-color:#c9a86a}
+.aq-arches path{fill:none;stroke:var(--line-bright);stroke-width:5;opacity:.8}
+.aq-ground{stroke:var(--line);stroke-width:3}
+.aq-gate{fill:var(--panel);stroke:var(--gold);stroke-width:2.4}
+.aq-grate{stroke:var(--gold);stroke-width:2;opacity:.7}
+.aq-valve{fill:var(--panel);stroke:var(--gold);stroke-width:2.6}
+.aq-valve-spokes{stroke:var(--gold);stroke-width:2.2}
+.aq-valve-hub{fill:var(--gold)}
+.aq-pulse{fill:none;stroke:var(--gold);stroke-width:1.6;opacity:.5;transform-origin:494px 176px;animation:aqpulse 2.8s ease-out infinite}
+@keyframes aqpulse{0%{transform:scale(.7);opacity:.55}100%{transform:scale(1.5);opacity:0}}
+.aq-fall{fill:none;stroke:#c9a86a;stroke-width:7;opacity:.45;stroke-linecap:round}
+.aq-fall2{stroke-width:2.4;stroke-dasharray:2 10;opacity:.95;animation:aqflow .7s linear infinite}
+.aq-drops circle{fill:#c9a86a;opacity:.9}
+.aq-basin{fill:none;stroke:var(--line-bright);stroke-width:5}
+.aq-basin-rim{stroke:var(--gold);stroke-width:5;stroke-linecap:round}
+.aq-basin-water{fill:rgba(201,168,106,.18)}
+.aq-basin-surface{fill:rgba(201,168,106,.34)}
+.aq-coins circle{fill:#c9a86a;stroke:#9c7c2e;stroke-width:1.6}
+.aq-coins text{fill:#0a0800;font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:12px;text-anchor:middle}
+@media(prefers-reduced-motion:reduce){.aq-stream2,.aq-fall2,.aq-pulse{animation:none}}</style>
 </head>
 <body>
 <canvas id="geo" aria-hidden="true"></canvas>
@@ -344,91 +373,72 @@ html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
   <div class="home-hero">
     <h1>Minimal Modular Meta Systems <span class="m3">(m3)</span></h1>
     <p class="home-hero-value">Converting data into actionable business signals</p>
-    <figure class="pipeline" aria-label="Illustration: a judge bangs a gavel and a for-sale sign goes up on a house. The two events come together and create a signal. The business acts on it and money drops into a wheelbarrow.">
+    <figure class="pipeline" aria-label="Illustration: raw data flows like water from a reservoir, across an aqueduct, through a filter gate that turns it into a signal, and into a basin.">
       <svg viewBox="0 0 980 380" role="img" aria-hidden="true">
         <defs>
-          <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="arr-head"/></marker>
+          <linearGradient id="aqWater" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" class="aq-w1"/><stop offset="0.62" class="aq-w2"/><stop offset="1" class="aq-w3"/>
+          </linearGradient>
+          <clipPath id="aqBasinClip"><path d="M796 196 L936 196 L918 322 L814 322 Z"/></clipPath>
         </defs>
 
-        <!-- monkey judge -->
-        <g id="judge" transform="translate(150 108)">
-          <path d="M-52 78 L-34 6 L34 6 L52 78 Z" fill="#2b2b33"/>
-          <path d="M-14 6 L0 34 L14 6 L8 2 L-8 2 Z" fill="#fdfaf0"/>
-          <circle cx="-40" cy="-34" r="15" fill="#b07a4f"/><circle cx="40" cy="-34" r="15" fill="#b07a4f"/>
-          <circle cx="-40" cy="-34" r="7" fill="#e8c39a"/><circle cx="40" cy="-34" r="7" fill="#e8c39a"/>
-          <circle cx="0" cy="-34" r="38" fill="#b07a4f"/>
-          <ellipse cx="0" cy="-22" rx="24" ry="19" fill="#e8c39a"/>
-          <circle cx="-12" cy="-42" r="4" fill="#241a10"/><circle cx="12" cy="-42" r="4" fill="#241a10"/>
-          <path d="M-24 -52 Q0 -62 24 -52" stroke="#241a10" stroke-width="3" fill="none" stroke-linecap="round"/>
-          <ellipse cx="0" cy="-26" rx="6" ry="4" fill="#c98d5f"/>
-          <path d="M-10 -12 Q0 -6 10 -12" stroke="#241a10" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-          <rect x="-58" y="78" width="116" height="12" rx="2" fill="#7a4a26"/>
-          <g id="gavelArm">
-            <path d="M34 26 Q66 18 78 -6" stroke="#2b2b33" stroke-width="15" fill="none" stroke-linecap="round"/>
-            <g id="gavel" transform="translate(82 -14) rotate(38)">
-              <rect x="-4" y="-34" width="8" height="38" rx="3" fill="#a9743f"/>
-              <rect x="-17" y="-52" width="34" height="20" rx="4" fill="#7a4a26"/>
-              <rect x="-17" y="-46" width="34" height="4" fill="#c9a86a"/>
-            </g>
-          </g>
-          <ellipse id="bang" cx="96" cy="72" rx="20" ry="5" fill="none" stroke="#c9a86a" stroke-width="2.5" opacity="0"/>
+        <!-- source reservoir -->
+        <path d="M28 330 L28 150 Q28 128 52 128 L168 128 Q192 128 192 150 L192 330" class="aq-stone"/>
+        <path d="M40 168 Q75 154 110 168 Q145 182 180 168 L180 318 L40 318 Z" class="aq-reservoir"/>
+        <path d="M40 168 Q75 154 110 168 Q145 182 180 168" class="aq-surface"/>
+        <g class="aq-raw">
+          <circle cx="66" cy="206" r="4"/><circle cx="104" cy="232" r="3"/><circle cx="142" cy="202" r="4.5"/>
+          <circle cx="82" cy="268" r="3"/><circle cx="128" cy="284" r="4"/><circle cx="158" cy="250" r="3"/>
+          <rect x="56" y="238" width="9" height="9" transform="rotate(24 60 242)"/>
+          <rect x="146" y="292" width="9" height="9" transform="rotate(-18 150 296)"/>
+        </g>
+        <text x="110" y="356" class="pl-step">RAW DATA</text>
+
+        <!-- aqueduct channel -->
+        <path d="M192 148 L796 176" class="aq-channel-top"/>
+        <path d="M192 176 L796 204" class="aq-channel-bot"/>
+        <path d="M192 162 L796 190" class="aq-stream"/>
+        <path d="M192 162 L796 190" class="aq-stream aq-stream2"/>
+
+        <!-- arches -->
+        <g class="aq-arches">
+          <path d="M232 330 L232 238 Q232 196 276 196 Q320 196 320 238 L320 330"/>
+          <path d="M356 330 L356 244 Q356 202 400 202 Q444 202 444 244 L444 330"/>
+          <path d="M480 330 L480 250 Q480 208 524 208 Q568 208 568 250 L568 330"/>
+          <path d="M604 330 L604 256 Q604 214 648 214 Q692 214 692 256 L692 330"/>
+        </g>
+        <path d="M212 330 L760 330" class="aq-ground"/>
+
+        <!-- filter gate / signal -->
+        <g transform="translate(494 176)">
+          <rect x="-30" y="-58" width="60" height="104" rx="4" class="aq-gate"/>
+          <path d="M-30 -30 L30 -30 M-30 -6 L30 -6 M-30 18 L30 18" class="aq-grate"/>
+          <circle r="17" cy="-58" class="aq-valve"/>
+          <path d="M-17 -58 L17 -58 M0 -75 L0 -41 M-12 -70 L12 -46 M12 -70 L-12 -46" class="aq-valve-spokes"/>
+          <circle r="5" cy="-58" class="aq-valve-hub"/>
+        </g>
+        <circle cx="494" cy="176" r="34" class="aq-pulse"/>
+        <text x="494" y="356" class="pl-step">SIGNAL</text>
+
+        <!-- falling stream into basin -->
+        <path d="M796 190 Q838 196 856 226 Q868 246 866 272" class="aq-fall"/>
+        <path d="M796 190 Q838 196 856 226 Q868 246 866 272" class="aq-fall aq-fall2"/>
+        <g class="aq-drops">
+          <circle cx="824" cy="204" r="4"/><circle cx="848" cy="228" r="3.4"/><circle cx="862" cy="254" r="4"/>
         </g>
 
-        <!-- house with for-sale sign -->
-        <g id="house" transform="translate(150 268)">
-          <rect x="-58" y="-6" width="116" height="76" fill="#f3e3c2" stroke="#a68d4f" stroke-width="2"/>
-          <path d="M-70 -6 L0 -58 L70 -6 Z" fill="#b5543c"/>
-          <rect x="-14" y="26" width="28" height="44" fill="#7a4a26"/>
-          <circle cx="8" cy="48" r="3" fill="#c9a86a"/>
-          <rect x="-46" y="12" width="24" height="24" fill="#9fd4e8" stroke="#a68d4f" stroke-width="2"/>
-          <rect x="24" y="12" width="24" height="24" fill="#9fd4e8" stroke="#a68d4f" stroke-width="2"/>
-          <g id="sign" transform="translate(88 70)">
-            <rect x="-3" y="-34" width="6" height="40" fill="#7a4a26"/>
-            <rect x="-36" y="-66" width="72" height="34" rx="3" fill="#fdfaf0" stroke="#b5543c" stroke-width="3"/>
-            <text x="0" y="-44" class="pl-sign-t">FOR SALE</text>
-          </g>
-        </g>
-
-        <!-- converging flows -->
-        <path id="plF1" d="M268 118 C 360 118, 400 158, 452 172" class="pl-flow"/>
-        <path id="plF3" d="M268 292 C 360 292, 400 212, 452 196" class="pl-flow"/>
-
-        <!-- signal burst -->
-        <g id="burst" transform="translate(505 184)">
-          <polygon id="burstStar" points="0,-62 13,-30 44,-44 30,-14 62,0 30,14 44,44 13,30 0,62 -13,30 -44,44 -30,14 -62,0 -30,-14 -44,-44 -13,-30" fill="#e9b949" stroke="#b98a1e" stroke-width="2"/>
-          <circle r="27" fill="#fdf3d0"/>
-          <text y="9" class="pl-burst-t">!</text>
-        </g>
-        <text x="505" y="282" class="pl-step">SIGNAL</text>
-
-        <path id="plF5" d="M580 184 L640 184" class="pl-flow" marker-end="url(#arr)"/>
-
-        <!-- cog -->
-        <g transform="translate(700 184)">
-          <g class="pl-gear">
-            <rect x="-8" y="-56" width="16" height="22" rx="2"/><rect x="-8" y="-56" width="16" height="22" rx="2" transform="rotate(45)"/>
-            <rect x="-8" y="-56" width="16" height="22" rx="2" transform="rotate(90)"/><rect x="-8" y="-56" width="16" height="22" rx="2" transform="rotate(135)"/>
-            <rect x="-8" y="-56" width="16" height="22" rx="2" transform="rotate(180)"/><rect x="-8" y="-56" width="16" height="22" rx="2" transform="rotate(225)"/>
-            <rect x="-8" y="-56" width="16" height="22" rx="2" transform="rotate(270)"/><rect x="-8" y="-56" width="16" height="22" rx="2" transform="rotate(315)"/>
-            <circle r="41"/><circle r="16" class="pl-cog-hole"/>
+        <!-- basin -->
+        <g clip-path="url(#aqBasinClip)">
+          <rect x="796" y="238" width="140" height="90" class="aq-basin-water"/>
+          <path d="M796 238 Q831 226 866 238 Q901 250 936 238 L936 328 L796 328 Z" class="aq-basin-surface"/>
+          <g class="aq-coins">
+            <circle cx="838" cy="292" r="11"/><circle cx="872" cy="304" r="11"/><circle cx="900" cy="288" r="11"/>
+            <text x="838" y="297">$</text><text x="872" y="309">$</text><text x="900" y="293">$</text>
           </g>
         </g>
-
-        <!-- wheelbarrow -->
-        <g id="barrow" transform="translate(838 268)">
-          <g id="plPile">
-            <rect x="-52" y="-16" width="36" height="16" rx="1" class="pl-bill" transform="rotate(-9 -34 -8)"/>
-            <rect x="-16" y="-20" width="36" height="16" rx="1" class="pl-bill" transform="rotate(7 2 -12)"/>
-            <rect x="16" y="-15" width="36" height="16" rx="1" class="pl-bill" transform="rotate(-4 34 -7)"/>
-          </g>
-          <path d="M-72 -6 L72 -6 L48 40 L-40 40 Z" fill="#3f7d5c" stroke="#2c5c42" stroke-width="2.5"/>
-          <path d="M48 34 L92 14" stroke="#7a4a26" stroke-width="7" stroke-linecap="round"/>
-          <path d="M-30 40 L-38 66 M34 40 L40 62" stroke="#5b5b66" stroke-width="6" stroke-linecap="round"/>
-          <circle cx="-52" cy="62" r="17" fill="#2b2b33"/><circle cx="-52" cy="62" r="6" fill="#c9a86a"/>
-          <text x="2" y="26" class="pl-bin-t">$</text>
-        </g>
-
-        <g id="plPackets"></g>
+        <path d="M788 196 L944 196 L922 330 L810 330 Z" class="aq-basin"/>
+        <path d="M780 196 L952 196" class="aq-basin-rim"/>
+        <text x="866" y="356" class="pl-step">VALUE</text>
       </svg>
     </figure>
   </div>
@@ -530,115 +540,6 @@ document.addEventListener('click',function(e){var b=e.target.closest?e.target.cl
       if(rows.length >= 3) list.innerHTML = rows.join('');
     })
     .catch(function(){});
-})();
-
-(function(){
-  var svg=document.querySelector('.pipeline svg'); if(!svg) return;
-  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var layer=document.getElementById('plPackets');
-  var arm=document.getElementById('gavelArm'), bang=document.getElementById('bang');
-  var sign=document.getElementById('sign'), star=document.getElementById('burstStar');
-  var pile=document.getElementById('plPile'), pileN=3;
-  var flows=[document.getElementById('plF1'),document.getElementById('plF3')];
-  var toCog=document.getElementById('plF5');
-  function packet(path,hot,dur,done){
-    if(reduced||!path){ if(done)done(); return; }
-    var c=document.createElementNS('http://www.w3.org/2000/svg','circle');
-    c.setAttribute('r',hot?5:4); c.setAttribute('class','pl-packet'+(hot?' hot':''));
-    layer.appendChild(c);
-    var len=path.getTotalLength(), t0=performance.now();
-    (function step(now){
-      var k=Math.min(1,(now-t0)/dur), pt=path.getPointAtLength(len*k);
-      c.setAttribute('cx',pt.x); c.setAttribute('cy',pt.y);
-      if(k<1) requestAnimationFrame(step); else { c.remove(); if(done)done(); }
-    })(t0);
-  }
-  function slam(done){
-    if(reduced){ if(done)done(); return; }
-    var t0=performance.now(), dur=750;
-    (function step(now){
-      var k=Math.min(1,(now-t0)/dur);
-      // raise, slam down twice
-      var a = k<0.35 ? -34*(k/0.35) : (k<0.5 ? -34+52*((k-0.35)/0.15) : (k<0.72 ? 18-46*((k-0.5)/0.22) : -28+46*((k-0.72)/0.28)));
-      arm.setAttribute('transform','rotate('+a+' 34 26)');
-      var hit = (k>0.48&&k<0.56)||k>0.96;
-      bang.setAttribute('opacity', hit?'0.9':'0');
-      if(k<1) requestAnimationFrame(step);
-      else { arm.removeAttribute('transform'); bang.setAttribute('opacity','0'); if(done)done(); }
-    })(t0);
-  }
-  function popSign(done){
-    if(reduced){ if(done)done(); return; }
-    var t0=performance.now(), dur=650;
-    (function step(now){
-      var k=Math.min(1,(now-t0)/dur);
-      var s = k<0.6 ? 0.2+1.05*(k/0.6) : 1.25-0.25*((k-0.6)/0.4);
-      sign.setAttribute('transform','translate(88 70) scale('+s+')');
-      if(k<1) requestAnimationFrame(step);
-      else { sign.setAttribute('transform','translate(88 70)'); if(done)done(); }
-    })(t0);
-  }
-  function burst(done){
-    if(reduced){ if(done)done(); return; }
-    var t0=performance.now(), dur=800;
-    (function step(now){
-      var k=Math.min(1,(now-t0)/dur);
-      var s = 1 + 0.45*Math.sin(Math.PI*k);
-      star.setAttribute('transform','scale('+s+') rotate('+(14*Math.sin(Math.PI*k))+')');
-      if(k<1) requestAnimationFrame(step);
-      else { star.removeAttribute('transform'); if(done)done(); }
-    })(t0);
-  }
-  function dropBill(done){
-    if(reduced){ if(done)done(); return; }
-    var g=document.createElementNS('http://www.w3.org/2000/svg','g');
-    var r=document.createElementNS('http://www.w3.org/2000/svg','rect');
-    r.setAttribute('x',-19); r.setAttribute('y',-8.5); r.setAttribute('width',38); r.setAttribute('height',17);
-    r.setAttribute('rx',1); r.setAttribute('class','pl-bill');
-    var tx=document.createElementNS('http://www.w3.org/2000/svg','text');
-    tx.setAttribute('y',4); tx.setAttribute('class','pl-bill-t'); tx.textContent='$';
-    g.appendChild(r); g.appendChild(tx); layer.appendChild(g);
-    var x0=700,y0=150,x1=790,y1=96,x2=812+(Math.random()*52),y2=248;
-    var t0=performance.now(), dur=1200, spin=(Math.random()*200-100);
-    (function step(now){
-      var k=Math.min(1,(now-t0)/dur);
-      var x=(1-k)*(1-k)*x0+2*(1-k)*k*x1+k*k*x2;
-      var y=(1-k)*(1-k)*y0+2*(1-k)*k*y1+k*k*y2;
-      g.setAttribute('transform','translate('+x+' '+y+') rotate('+(spin*k)+')');
-      if(k<1) requestAnimationFrame(step);
-      else{
-        g.remove();
-        if(pile && pileN<13){
-          pileN++;
-          var b=document.createElementNS('http://www.w3.org/2000/svg','rect');
-          b.setAttribute('x',-56+Math.random()*76); b.setAttribute('y',-14-pileN*1.7);
-          b.setAttribute('width',36); b.setAttribute('height',16); b.setAttribute('rx',1);
-          b.setAttribute('class','pl-bill');
-          b.setAttribute('transform','rotate('+(Math.random()*18-9)+' 0 -10)');
-          pile.appendChild(b);
-        }
-        if(done)done();
-      }
-    })(t0);
-  }
-  function cycle(){
-    slam(function(){
-      popSign(function(){
-        var arrived=0;
-        flows.forEach(function(f){
-          packet(f,false,1050,function(){
-            arrived++;
-            if(arrived===2) burst(function(){
-              packet(toCog,true,600,function(){
-                dropBill(function(){ setTimeout(cycle, 1500); });
-              });
-            });
-          });
-        });
-      });
-    });
-  }
-  if(!reduced) setTimeout(cycle,700);
 })();</script>
 </body>
 </html>
