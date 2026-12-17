@@ -260,9 +260,6 @@ html[data-theme="light"]{--text:#3a3222;--muted:#6b6250;--dim:#948a74}
 .gh-when{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--dim);white-space:nowrap}
 .gh-activity-note{color:var(--dim);font-size:13px;margin:12px 0 0}
 .gh-activity-note a{color:var(--gold2);font-weight:700;text-decoration:none}
-.pipeline{max-width:980px;margin:34px auto 0;padding:0}
-.pipeline svg{width:100%;height:auto;display:block}
-.pipeline figcaption{color:var(--muted);font-size:14.5px;margin-top:10px}
 .pl-box rect{fill:var(--panel);stroke:var(--line-bright);stroke-width:1}
 .pl-out rect{stroke:var(--teal)}
 .pl-t{fill:var(--text);font-family:Manrope,system-ui,sans-serif;font-weight:800;font-size:15px;text-anchor:middle}
@@ -313,43 +310,15 @@ html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
 .pl-t{font-size:16.5px}
 .pl-s{font-size:11.5px;font-family:Manrope,system-ui,sans-serif}
 .pl-cap{font-size:11.5px;letter-spacing:.06em}
-.pl-step{fill:var(--gold2);font-family:Manrope,system-ui,sans-serif;font-weight:800;font-size:14px;text-anchor:middle}
 .pl-sig-s{font-size:12.5px}
 .pl-ticker{font-size:13.5px;font-family:Manrope,system-ui,sans-serif}
 .pl-sign-t{fill:#b5543c;font-family:Manrope,system-ui,sans-serif;font-weight:900;font-size:14px;text-anchor:middle;letter-spacing:.04em}
 .pl-burst-t{fill:#b98a1e;font-family:Manrope,system-ui,sans-serif;font-weight:900;font-size:34px;text-anchor:middle}
 #burstStar{transform-origin:0 0}
-#gavelArm{transform-origin:34px 26px}
 #sign{transform-origin:88px 70px}
 
-.aq-stone{fill:none;stroke:var(--line-bright);stroke-width:5}
-.aq-reservoir{fill:rgba(125,216,204,.16)}
-.aq-surface{fill:none;stroke:var(--teal);stroke-width:2.4;opacity:.85}
-.aq-raw circle,.aq-raw rect{fill:var(--dim);opacity:.75}
-.aq-channel-top,.aq-channel-bot{stroke:var(--line-bright);stroke-width:5;fill:none}
-.aq-stream{stroke:url(#aqWater);stroke-width:9;fill:none;opacity:.5}
-.aq-stream2{stroke:var(--teal);stroke-width:2.6;stroke-dasharray:3 14;opacity:.95;animation:aqflow 1.1s linear infinite}
 @keyframes aqflow{to{stroke-dashoffset:-17}}
-.aq-w1{stop-color:#7dd8cc}.aq-w2{stop-color:#7dd8cc}.aq-w3{stop-color:#c9a86a}
-.aq-arches path{fill:none;stroke:var(--line-bright);stroke-width:5;opacity:.8}
-.aq-ground{stroke:var(--line);stroke-width:3}
-.aq-gate{fill:var(--panel);stroke:var(--gold);stroke-width:2.4}
-.aq-grate{stroke:var(--gold);stroke-width:2;opacity:.7}
-.aq-valve{fill:var(--panel);stroke:var(--gold);stroke-width:2.6}
-.aq-valve-spokes{stroke:var(--gold);stroke-width:2.2}
-.aq-valve-hub{fill:var(--gold)}
-.aq-pulse{fill:none;stroke:var(--gold);stroke-width:1.6;opacity:.5;transform-origin:494px 176px;animation:aqpulse 2.8s ease-out infinite}
-@keyframes aqpulse{0%{transform:scale(.7);opacity:.55}100%{transform:scale(1.5);opacity:0}}
-.aq-fall{fill:none;stroke:#c9a86a;stroke-width:7;opacity:.45;stroke-linecap:round}
-.aq-fall2{stroke-width:2.4;stroke-dasharray:2 10;opacity:.95;animation:aqflow .7s linear infinite}
-.aq-drops circle{fill:#c9a86a;opacity:.9}
-.aq-basin{fill:none;stroke:var(--line-bright);stroke-width:5}
-.aq-basin-rim{stroke:var(--gold);stroke-width:5;stroke-linecap:round}
-.aq-basin-water{fill:rgba(201,168,106,.18)}
-.aq-basin-surface{fill:rgba(201,168,106,.34)}
-.aq-coins circle{fill:#c9a86a;stroke:#9c7c2e;stroke-width:1.6}
-.aq-coins text{fill:#0a0800;font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:12px;text-anchor:middle}
-@media(prefers-reduced-motion:reduce){.aq-stream2,.aq-fall2,.aq-pulse{animation:none}}</style>
+@keyframes aqpulse{0%{transform:scale(.7);opacity:.55}100%{transform:scale(1.5);opacity:0}}</style>
 </head>
 <body>
 <canvas id="geo" aria-hidden="true"></canvas>
@@ -373,74 +342,6 @@ html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
   <div class="home-hero">
     <h1>Minimal Modular Meta Systems <span class="m3">(m3)</span></h1>
     <p class="home-hero-value">Converting data into actionable business signals</p>
-    <figure class="pipeline" aria-label="Illustration: raw data flows like water from a reservoir, across an aqueduct, through a filter gate that turns it into a signal, and into a basin.">
-      <svg viewBox="0 0 980 380" role="img" aria-hidden="true">
-        <defs>
-          <linearGradient id="aqWater" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" class="aq-w1"/><stop offset="0.62" class="aq-w2"/><stop offset="1" class="aq-w3"/>
-          </linearGradient>
-          <clipPath id="aqBasinClip"><path d="M796 196 L936 196 L918 322 L814 322 Z"/></clipPath>
-        </defs>
-
-        <!-- source reservoir -->
-        <path d="M28 330 L28 150 Q28 128 52 128 L168 128 Q192 128 192 150 L192 330" class="aq-stone"/>
-        <path d="M40 168 Q75 154 110 168 Q145 182 180 168 L180 318 L40 318 Z" class="aq-reservoir"/>
-        <path d="M40 168 Q75 154 110 168 Q145 182 180 168" class="aq-surface"/>
-        <g class="aq-raw">
-          <circle cx="66" cy="206" r="4"/><circle cx="104" cy="232" r="3"/><circle cx="142" cy="202" r="4.5"/>
-          <circle cx="82" cy="268" r="3"/><circle cx="128" cy="284" r="4"/><circle cx="158" cy="250" r="3"/>
-          <rect x="56" y="238" width="9" height="9" transform="rotate(24 60 242)"/>
-          <rect x="146" y="292" width="9" height="9" transform="rotate(-18 150 296)"/>
-        </g>
-        <text x="110" y="356" class="pl-step">RAW DATA</text>
-
-        <!-- aqueduct channel -->
-        <path d="M192 148 L796 176" class="aq-channel-top"/>
-        <path d="M192 176 L796 204" class="aq-channel-bot"/>
-        <path d="M192 162 L796 190" class="aq-stream"/>
-        <path d="M192 162 L796 190" class="aq-stream aq-stream2"/>
-
-        <!-- arches -->
-        <g class="aq-arches">
-          <path d="M232 330 L232 238 Q232 196 276 196 Q320 196 320 238 L320 330"/>
-          <path d="M356 330 L356 244 Q356 202 400 202 Q444 202 444 244 L444 330"/>
-          <path d="M480 330 L480 250 Q480 208 524 208 Q568 208 568 250 L568 330"/>
-          <path d="M604 330 L604 256 Q604 214 648 214 Q692 214 692 256 L692 330"/>
-        </g>
-        <path d="M212 330 L760 330" class="aq-ground"/>
-
-        <!-- filter gate / signal -->
-        <g transform="translate(494 176)">
-          <rect x="-30" y="-58" width="60" height="104" rx="4" class="aq-gate"/>
-          <path d="M-30 -30 L30 -30 M-30 -6 L30 -6 M-30 18 L30 18" class="aq-grate"/>
-          <circle r="17" cy="-58" class="aq-valve"/>
-          <path d="M-17 -58 L17 -58 M0 -75 L0 -41 M-12 -70 L12 -46 M12 -70 L-12 -46" class="aq-valve-spokes"/>
-          <circle r="5" cy="-58" class="aq-valve-hub"/>
-        </g>
-        <circle cx="494" cy="176" r="34" class="aq-pulse"/>
-        <text x="494" y="356" class="pl-step">SIGNAL</text>
-
-        <!-- falling stream into basin -->
-        <path d="M796 190 Q838 196 856 226 Q868 246 866 272" class="aq-fall"/>
-        <path d="M796 190 Q838 196 856 226 Q868 246 866 272" class="aq-fall aq-fall2"/>
-        <g class="aq-drops">
-          <circle cx="824" cy="204" r="4"/><circle cx="848" cy="228" r="3.4"/><circle cx="862" cy="254" r="4"/>
-        </g>
-
-        <!-- basin -->
-        <g clip-path="url(#aqBasinClip)">
-          <rect x="796" y="238" width="140" height="90" class="aq-basin-water"/>
-          <path d="M796 238 Q831 226 866 238 Q901 250 936 238 L936 328 L796 328 Z" class="aq-basin-surface"/>
-          <g class="aq-coins">
-            <circle cx="838" cy="292" r="11"/><circle cx="872" cy="304" r="11"/><circle cx="900" cy="288" r="11"/>
-            <text x="838" y="297">$</text><text x="872" y="309">$</text><text x="900" y="293">$</text>
-          </g>
-        </g>
-        <path d="M788 196 L944 196 L922 330 L810 330 Z" class="aq-basin"/>
-        <path d="M780 196 L952 196" class="aq-basin-rim"/>
-        <text x="866" y="356" class="pl-step">VALUE</text>
-      </svg>
-    </figure>
   </div>
   <p class="homefoot"><button type="button" class="inquiry-open" aria-haspopup="dialog" aria-controls="inquiryModal">Describe it — get a straight quote · Start an inquiry →</button></p>
 </section>
