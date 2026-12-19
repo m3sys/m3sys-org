@@ -5,16 +5,13 @@
 
 ## Products
 - [Surface](https://surface.m3sys.org): Website and Google Business Profile management for local businesses. $500 setup; $100/month website only (site, hosting, edits, call tracking); $300/month full package (adds Google Business Profile management, review automation, monthly report and strategy call).
-- [SWFL Real Estate — Weekly Parcel Sales Signals](https://m3sys.org/products/): Weekly Lee County distressed-property list — lis pendens filings and foreclosure / tax-deed auctions matched to the property appraiser roll and scored for motivation. $99 for a single list, $79/month for weekly CSV delivery by email. Free 10-row sample via travis@m3sys.org.
+- [Lee County Real Estate Hotlist](https://m3sys.org/products/): Weekly Lee County distressed-property list — lis pendens filings and foreclosure / tax-deed auctions matched to the property appraiser roll and scored for motivation. $99 for a single list, $79/month for weekly CSV delivery by email. Free 10-row sample via travis@m3sys.org.
 
 ## Services
-- [Services overview](https://m3sys.org/services/): Data, Full-Stack Development, Artificial Intelligence, Automation, Digital Presence — plus on-site services in Southwest Florida. Every service quoted flat before work starts.
-- [Data](https://m3sys.org/services/data/): Data pipelines, web scraping and data collection, qualified lead gathering.
-- [Full-Stack Development](https://m3sys.org/services/full-stack/): Web apps, REST APIs, CRM systems, websites.
-- [Artificial Intelligence & LLM Systems](https://m3sys.org/services/ai/): RAG systems grounded in your data, machine learning, chat bots.
-- [Automation](https://m3sys.org/services/automation/): Workflows, approval queues, monitoring.
-- [Digital Presence Management](https://m3sys.org/services/digital-presence/): Search Engine Optimization, search marketing, content, social.
-- [On-Site Services](https://m3sys.org/services/on-site/): Equipment install, computer setup and data transfer, server and office networks in Fort Myers, Cape Coral, Lehigh Acres and Estero. Most jobs flat-rated $50-$100, quoted first.
+- [Services overview](https://m3sys.org/services/): Three services, every one quoted flat before work starts.
+- [Custom Data Pipelines](https://m3sys.org/services/custom-data-pipelines/): Data collected, cleaned, joined and delivered on a schedule — CSV, Excel, JSON, SQLite, or API.
+- [Full Stack Development](https://m3sys.org/services/full-stack-development/): Complete web applications, REST APIs, CRM systems and websites — database to interface, one builder.
+- [Scrapy Development](https://m3sys.org/services/scrapy-development/): Production web scraping spiders and item pipelines — structured extraction at scale, resumable and monitored.
 
 ## About
 - [About](https://m3sys.org/about/): One-person studio run by Travis White in Fort Myers, Florida.

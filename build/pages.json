@@ -2,85 +2,64 @@
  "404": {
   "out": "404.html",
   "title": "Page not found | m3sys",
-  "description": "m3sys builds data pipelines, automation and RAG systems in Fort Myers, FL. Products: Surface and Southwest Florida real estate enriched data.",
+  "description": "m3sys builds custom data pipelines, full stack web applications and Scrapy web scrapers in Fort Myers, FL. Products: Surface and the Lee County Real Estate Hotlist.",
   "path": "/",
   "nav": null
  },
  "about": {
   "out": "about/index.html",
   "title": "About | m3sys",
-  "description": "m3sys is a one-person systems, data and software studio in Fort Myers, Florida, building data pipelines, automation and Artificial Intelligence systems, plus Surface and SWFL real estate data products.",
+  "description": "m3sys is a one-person systems, data and software studio in Fort Myers, Florida: custom data pipelines, full stack development and Scrapy development, plus Surface and the Lee County Real Estate Hotlist.",
   "path": "/about/",
   "nav": "about"
  },
  "deploy": {
   "out": "deploy/index.html",
-  "title": "Deploy \u2014 Cloudflare Pages Static Bundle | m3sys",
+  "title": "Deploy — Cloudflare Pages Static Bundle | m3sys",
   "description": "Static deployment files for m3sys.org: robots.txt, llms.txt, sitemap.xml, favicon, and per-page titles and meta.",
   "path": "/deploy/",
   "nav": null
  },
  "home": {
   "out": "index.html",
-  "title": "m\u00b3 systems \u2014 Minimal, Modular, Meta Systems | Creating actionable business signals from mundane data",
-  "description": "m3sys builds data pipelines, automation and RAG systems in Fort Myers, FL. Products: Surface and Southwest Florida real estate enriched data.",
+  "title": "m³ systems — Minimal, Modular, Meta Systems | Creating actionable business signals from mundane data",
+  "description": "m3sys builds custom data pipelines, full stack web applications and Scrapy web scrapers in Fort Myers, FL. Products: Surface and the Lee County Real Estate Hotlist.",
   "path": "/",
   "nav": null
  },
  "products": {
   "out": "products/index.html",
-  "title": "Products \u2014 Surface & SWFL Real Estate Signals | m3sys",
-  "description": "Surface: website and Google Business Profile management, $500 setup, $100/month website only or $300/month full package. SWFL Real Estate Weekly Parcel Sales Signals: Lee County distressed-property list, $99 one list or $79/month weekly, free sample on request.",
+  "title": "Products — Surface & Lee County Real Estate Hotlist | m3sys",
+  "description": "Surface: website and Google Business Profile management, $500 setup, $100/month website only or $300/month full package. Lee County Real Estate Hotlist: weekly distressed-property list, $99 one list or $79/month weekly, free sample on request.",
   "path": "/products/",
   "nav": "products"
  },
- "services-ai": {
-  "out": "services/ai/index.html",
-  "title": "Artificial Intelligence &amp; LLM Systems \u2014 RAG, Machine Learning &amp; Chat Bots | m3sys",
-  "description": "Artificial Intelligence systems from m3sys in Fort Myers, FL: RAG models &amp; LLM systems grounded in your data, practical machine learning, and chat bots that answer from your real information.",
-  "path": "/services/ai/",
-  "nav": "services"
- },
- "services-automation": {
-  "out": "services/automation/index.html",
-  "title": "Automation \u2014 Workflows, Approval Queues &amp; Monitoring | m3sys",
-  "description": "Automation from m3sys in Fort Myers, FL: Data, Full-Stack, and Artificial Intelligence wired together so repetitive work runs itself \u2014 approval queues, run logs, and monitoring, with a human on the gate.",
-  "path": "/services/automation/",
-  "nav": "services"
- },
- "services-data": {
-  "out": "services/data/index.html",
-  "title": "Data Services \u2014 Pipelines, Web Scraping &amp; Qualified Leads | m3sys",
-  "description": "Data services from m3sys in Fort Myers, FL: data pipelines, web scraping &amp; data collection, and qualified lead gathering \u2014 cleaned, deduplicated, and delivered as CSV, Excel, JSON, SQLite, or API.",
-  "path": "/services/data/",
-  "nav": "services"
- },
- "services-digital-presence": {
-  "out": "services/digital-presence/index.html",
-  "title": "Digital Presence Management \u2014 SEO, Search Marketing, Content &amp; Social | m3sys",
-  "description": "Digital presence management from m3sys in Fort Myers, FL: search engine optimization and local SEO, geo-targeted search marketing and backlinking, siloed page design, original content on an automated publishing schedule, and social media management.",
-  "path": "/services/digital-presence/",
-  "nav": "services"
- },
- "services-full-stack": {
-  "out": "services/full-stack/index.html",
-  "title": "Full-Stack Development \u2014 Web Apps, REST APIs, CRM &amp; Websites | m3sys",
-  "description": "Full-stack development from m3sys in Fort Myers, FL: complete web applications, REST API development, CRM systems, and websites &amp; design \u2014 database to interface, one builder.",
-  "path": "/services/full-stack/",
-  "nav": "services"
- },
  "services": {
   "out": "services/index.html",
-  "title": "Services \u2014 Data, Full-Stack & Artificial Intelligence: APIs, RAG, Qualified Leads | m3sys",
-  "description": "Services in five families: Data (pipelines, scraping, qualified leads), Full-Stack (web apps, REST APIs, CRM, websites), Artificial Intelligence (RAG, machine learning, chat bots), Automation across all three, and Digital Presence (SEO, search marketing, content, social) \u2014 plus on-site services in Southwest Florida.",
+  "title": "Services — Custom Data Pipelines, Full Stack Development & Scrapy Development | m3sys",
+  "description": "Three services from m3sys in Fort Myers, FL: Custom Data Pipelines, Full Stack Development, and Scrapy Development. Every service quoted flat before work starts.",
   "path": "/services/",
   "nav": "services"
  },
- "services-on-site": {
-  "out": "services/on-site/index.html",
-  "title": "On-Site Services in Southwest Florida | m3sys",
-  "description": "On-site tech services from m3sys: equipment install, computer setup &amp; data transfer, and server &amp; office networks in Fort Myers, Cape Coral, Lehigh Acres &amp; Estero. Most jobs flat-rated $50\u2013$100, quoted first.",
-  "path": "/services/on-site/",
+ "services-custom-data-pipelines": {
+  "out": "services/custom-data-pipelines/index.html",
+  "title": "Custom Data Pipelines — Collection, Cleaning & Delivery | m3sys",
+  "description": "Custom data pipelines from m3sys in Fort Myers, FL: scheduled collection, cleaning, joining and deduplication, delivered as CSV, Excel, JSON, SQLite, or API.",
+  "path": "/services/custom-data-pipelines/",
+  "nav": "services"
+ },
+ "services-full-stack-development": {
+  "out": "services/full-stack-development/index.html",
+  "title": "Full Stack Development — Web Apps, REST APIs, CRM & Websites | m3sys",
+  "description": "Full stack development from m3sys in Fort Myers, FL: complete web applications, REST API development, CRM systems, and websites — database to interface, one builder.",
+  "path": "/services/full-stack-development/",
+  "nav": "services"
+ },
+ "services-scrapy-development": {
+  "out": "services/scrapy-development/index.html",
+  "title": "Scrapy Development — Web Scraping Spiders & Data Extraction | m3sys",
+  "description": "Scrapy development from m3sys in Fort Myers, FL: production web scraping spiders, item pipelines and structured data extraction at scale — resumable, monitored, delivered clean.",
+  "path": "/services/scrapy-development/",
   "nav": "services"
  }
 }

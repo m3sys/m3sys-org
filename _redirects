@@ -1,2 +1,14 @@
 /blog/* / 301
 /blog / 301
+/services/data/ /services/custom-data-pipelines/ 301
+/services/data /services/custom-data-pipelines/ 301
+/services/full-stack/ /services/full-stack-development/ 301
+/services/full-stack /services/full-stack-development/ 301
+/services/ai/ /services/ 301
+/services/ai /services/ 301
+/services/automation/ /services/ 301
+/services/automation /services/ 301
+/services/digital-presence/ /services/ 301
+/services/digital-presence /services/ 301
+/services/on-site/ /services/ 301
+/services/on-site /services/ 301

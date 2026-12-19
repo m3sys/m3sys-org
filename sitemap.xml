@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://m3sys.org/</loc></url>
-  <url><loc>https://m3sys.org/services/</loc></url>
-  <url><loc>https://m3sys.org/services/data/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://m3sys.org/services/full-stack/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://m3sys.org/services/ai/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://m3sys.org/services/automation/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://m3sys.org/services/digital-presence/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://m3sys.org/services/on-site/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://m3sys.org/products/</loc></url>
+  <url><loc>https://m3sys.org/services/</loc></url>
+  <url><loc>https://m3sys.org/services/custom-data-pipelines/</loc></url>
+  <url><loc>https://m3sys.org/services/full-stack-development/</loc></url>
+  <url><loc>https://m3sys.org/services/scrapy-development/</loc></url>
   <url><loc>https://m3sys.org/about/</loc></url>
 </urlset>
