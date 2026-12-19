@@ -27,3 +27,62 @@
 .gh-when{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--dim);white-space:nowrap}
 .gh-activity-note{color:var(--dim);font-size:13px;margin:12px 0 0}
 .gh-activity-note a{color:var(--gold2);font-weight:700;text-decoration:none}
+.pl-box rect{fill:var(--panel);stroke:var(--line-bright);stroke-width:1}
+.pl-out rect{stroke:var(--teal)}
+.pl-t{fill:var(--text);font-family:Manrope,system-ui,sans-serif;font-weight:800;font-size:15px;text-anchor:middle}
+.pl-s{fill:var(--muted);font-family:"IBM Plex Mono",monospace;font-size:10.5px;text-anchor:middle}
+.pl-cap{fill:var(--dim);font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-anchor:middle}
+.pl-flow{fill:none;stroke:var(--teal);stroke-width:1.6;stroke-dasharray:5 5;opacity:.75;animation:pldash 1.6s linear infinite}
+.arr-head{fill:var(--teal)}
+@keyframes pldash{to{stroke-dashoffset:-10}}
+.pl-signal{fill:var(--panel);stroke:var(--gold);stroke-width:2}
+.pl-pulse{fill:none;stroke:var(--gold);stroke-width:1.4;opacity:.55;transform-origin:585px 160px;animation:plpulse 2.6s ease-out infinite}
+@keyframes plpulse{0%{transform:scale(.82);opacity:.6}100%{transform:scale(1.18);opacity:0}}
+.pl-sig-t{fill:var(--gold2);font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:14px;letter-spacing:.18em;text-anchor:middle}
+.pl-sig-s{fill:var(--muted);font-family:Manrope,system-ui,sans-serif;font-size:11.5px;text-anchor:middle}
+.pl-gear rect,.pl-gear circle{fill:var(--panel);stroke:var(--teal);stroke-width:1.6}
+.pl-cog-hole{fill:var(--bg)}
+.pl-gear{transform-origin:0 0;animation:plspin 24s linear infinite}
+@keyframes plspin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.pl-flow,.pl-pulse,.pl-gear{animation:none}}
+.pl-live{fill:var(--teal);font-family:"IBM Plex Mono",monospace;font-size:11px;text-anchor:middle}
+.pl-packet{fill:var(--teal)}
+.pl-packet.hot{fill:var(--gold2)}
+.pl-ticker{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted);margin:6px 0 0;min-height:1.4em}
+.pl-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-right:8px;animation:plblink 1.8s ease-in-out infinite}
+@keyframes plblink{0%,100%{opacity:1}50%{opacity:.25}}
+.pl-signal.flash{stroke:var(--gold2);stroke-width:3.5}
+@media(prefers-reduced-motion:reduce){.pl-dot{animation:none}}
+.pl-box rect.event{stroke:var(--gold2);stroke-width:2.2}
+#plJoin.matched{stroke:var(--teal);stroke-width:2.2}
+.pl-money{fill:var(--gold2);font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:17px;letter-spacing:.2em;text-anchor:middle;opacity:0}
+.pl-money.show{animation:plmoney 1.6s ease-out}
+@keyframes plmoney{0%{opacity:0;transform:translateY(8px)}25%{opacity:1}100%{opacity:0;transform:translateY(-14px)}}
+.pl-chaos{fill:var(--dim);opacity:.5}
+@media(prefers-reduced-motion:reduce){.pl-money.show{animation:none;opacity:0}}
+.gh-pill{color:var(--teal);border-color:var(--teal)}
+.gh-pill:hover{color:var(--teal);border-color:var(--teal)}
+.gh-main a,.gh-activity-note a{color:var(--teal)}
+.pl-bin{fill:var(--panel);stroke:var(--gold);stroke-width:1.6}
+.pl-bin-t{fill:var(--gold2);font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:14px;text-anchor:middle}
+.pl-bill{fill:#2e7d5b;stroke:#9fd8bb;stroke-width:.8}
+.pl-bill-t{fill:#eafff2;font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:10px;text-anchor:middle}
+html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
+.gh-pill{color:var(--text);border-color:var(--line-bright)}
+.gh-pill:hover{color:var(--teal);border-color:var(--teal)}
+.gh-main a{color:var(--text)}
+.gh-main a:hover{color:var(--teal)}
+.gh-activity-note a{color:var(--text)}
+.gh-activity-note a:hover{color:var(--teal)}
+.pl-t{font-size:16.5px}
+.pl-s{font-size:11.5px;font-family:Manrope,system-ui,sans-serif}
+.pl-cap{font-size:11.5px;letter-spacing:.06em}
+.pl-sig-s{font-size:12.5px}
+.pl-ticker{font-size:13.5px;font-family:Manrope,system-ui,sans-serif}
+.pl-sign-t{fill:#b5543c;font-family:Manrope,system-ui,sans-serif;font-weight:900;font-size:14px;text-anchor:middle;letter-spacing:.04em}
+.pl-burst-t{fill:#b98a1e;font-family:Manrope,system-ui,sans-serif;font-weight:900;font-size:34px;text-anchor:middle}
+#burstStar{transform-origin:0 0}
+#sign{transform-origin:88px 70px}
+
+@keyframes aqflow{to{stroke-dashoffset:-17}}
+@keyframes aqpulse{0%{transform:scale(.7);opacity:.55}100%{transform:scale(1.5);opacity:0}}

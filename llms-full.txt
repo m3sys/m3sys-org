@@ -211,7 +211,7 @@ How we work →
 ## Products
 
 Home / products/
-Products · /products/Built once, working alwaysTwo product lines: Surface for local visibility, and Data — weekly parcel sales signals delivered by email.
+Products · /products/Built once, working alwaysTwo product lines: Surface for local visibility, and Data — enriched datasets and the platform that produces them.
 Live — surface.m3sys.orgSurface
 A subscription that keeps local businesses visible on Google. Posts and images are prepared automatically, reviewed by a human, and published only after approval — automation with a person on the gate.
 - Dashboard queues GBP posts and images for one-tap approval
@@ -223,34 +223,41 @@ to be found on Google
 STATUS
 Live · Taking customers
 Visit Surface ↗
-DataSignals in your inbox, every week
-Public records are public — but they're scattered across the clerk, the auction calendars, and the parcel roll, in three different formats. We collect them, join them at the parcel, score what matters, and email you the short list.
-Data · Weekly emailSWFL Real Estate — Weekly Parcel Sales Signals
-Weekly parcel sales signals, delivered right to your email. No portal to log into and no raw county exports to wrestle with — a ranked list of Southwest Florida parcels showing signs they may sell, ready to work the day it lands.
-Every week, fresh public-record events — lis pendens (pre-foreclosure) filings, foreclosure and tax-deed auctions — are matched against the county parcel roll and scored. Each row carries the property, the owner, the mailing address, and the reason it made the list, in plain English. Matches are exact or uniquely verified; anything ambiguous is held out rather than guessed.
-Signals: pre-foreclosure lis pendens (filing date, case number); foreclosure and tax-deed auctions (sale dates); owner name, mailing vs. property address, absentee and entity flags; parcel ID, address, county value, sale history where the roll carries it; motivation score with plain-English reasons.
-$99 for a single list, or $79/month for the weekly delivery. Free sample on request — check the matches yourself before buying.
-DELIVERY
-Weekly, right to your email — CSV, mail-ready, no login
+DataEnriched data, ready to work
+Public records are public — but they're scattered, messy, and in three different formats. Data products are those sources collected, joined, and cleaned into one usable dataset.
+Data · FlagshipSouthwest Florida Real Estate — Enriched Data
+Lee County property data enriched end-to-end: county appraiser records joined with foreclosure filings on Parcel ID, so every row carries the property, the owner, the history, and the event — not just an address.
+Field groupWhat's in itPropertyParcel ID (strap), address, assessed value, property typeOwnerOwner name & mailing address from county recordsHistorySales history, permits, assigned contractor contact infoDistress signalsForeclosure case number, final judgment, sale date; lis pendens filings (MVP scope)
+Built for investors and wholesalers working Lee County — motivated-seller lists for outreach and investor meetings, refreshed from source. Ask for the current coverage window and a sample before you buy anything.
 COVERAGE
-Lee County, FL — live; rest of SWFL rolling out
+Lee County, FL (base)
+Charlotte County — next
 SOURCES
-Clerk filings, auction calendars, county parcel roll
-COMING LATER
-Online platform with customized alerting — your areas, signals and thresholds. Future plans; email delivery is the product today.
-Get a free sample: travis@m3sys.org
+County appraiser (LEEPa)
+Clerk foreclosure records
+DELIVERY
+CSV · Excel · SQLite
+Plain-text lists on request
+USE CASES
+Motivated-seller outreach
+Investor / REIA lists
+Contractor lead lists
+How the pipeline is built →
+The crawler built from the meta. Give it a domain and the dataset you want: it profiles the site, then generates the scraper from that profile — no hand-written scraper per site. It's the engine underneath the enriched data products above, and usage of the platform itself will be sold alongside them.
+- Chainable by design: scrapers are nodes — source, scraper, transform, join, sink — composed into pipelines, so one scrape's output can feed the next
+- Self-enriching items: a scraped item can trigger a further scrape to enrich itself, instead of waiting for a separate job
+- Raw captures stored first, typed items flowing between nodes — when a site changes, only the broken node gets repaired
+- Two ways to buy: the data it produces, or usage of the platform to run your own pipelines
+STATUS
+In build — powering the
+Lee County data products
+HOW IT WORKS
+Domain + dataset in
+Site profile (the meta)
+Scraper generated from it
+ARCHITECTURE
+Typed items · Chainable nodes
+Reactive scrape triggers
+Cloudflare Workers / Queues / D1 / R2
+How the pipelines are built →
 
-## Blog
-
-Home / blog/
-Blog · /blog/From the Workbench
-Notes from building data pipelines, software, and AI systems — the reasoning public, not just the results.
-Tech Debt at Machine Speed — 2026-11-23
-The LLM wrote it fast. Now who maintains it? LLMs produce plausible code faster than anyone can review it, so tech debt now accumulates at generation speed. Here's what that debt looks like, why it happens, and the guardrails that keep a codebase clean.
-https://m3sys.org/blog/tech-debt-at-machine-speed/
-Impact of AI on Software Roles — 2026-10-01
-AI is reshaping software engineering — augmentation over replacement, a rising bar for juniors, and new roles emerging as routine coding gets delegated to the machine.
-https://m3sys.org/blog/impact-of-ai-on-software-roles/
-Tags — every topic on the blog, counted: https://m3sys.org/blog/tags/
-Archive — every post by year and month: https://m3sys.org/blog/archive/
-RSS: https://m3sys.org/blog/rss.xml

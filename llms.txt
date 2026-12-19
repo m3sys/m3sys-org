@@ -1,31 +1,24 @@
 # m3sys
 > Systems, data & software studio in Fort Myers, Florida.
-> Data pipelines, automation, and RAG / LLM systems.
+> Converting data into actionable business signals.
 > Full text of this site: https://m3sys.org/llms-full.txt
 
-## Services
-- [Services overview](https://m3sys.org/services/): Five families — Data, Full-Stack, Artificial Intelligence, Automation, Digital Presence — plus on-site services in Southwest Florida.
-- [Data](https://m3sys.org/services/data/): Data Pipelines, Web Scraping & Data Collection, Qualified Lead Gathering.
-- [Full-Stack Development](https://m3sys.org/services/full-stack/): Web Apps, REST API Development, CRM Systems, Websites & Design.
-- [Artificial Intelligence & LLM Systems](https://m3sys.org/services/ai/): RAG Models & LLM Systems, Machine Learning, Chat Bots.
-- [Automation](https://m3sys.org/services/automation/): Workflows, approval queues, monitoring — Data, Full-Stack & Artificial Intelligence wired together.
-- [Digital Presence Management](https://m3sys.org/services/digital-presence/): Search Engine Optimization, Search Engine Marketing, Siloed Page Design, Original Content Creation & Automated Publishing, Social Media Management.
-- [On-Site Services](https://m3sys.org/services/on-site/): Equipment install, computer setup & data transfer, server & office networks in Fort Myers, Cape Coral, Lehigh Acres & Estero.
-
 ## Products
-- Surface: https://surface.m3sys.org
-- Data — SWFL Real Estate, Weekly Parcel Sales Signals: ranked motivated-seller parcels from Lee County public records (lis pendens, foreclosure and tax-deed auctions, absentee/entity ownership), matched to the parcel roll and delivered by email weekly. $99 one list / $79 per month; free sample on request. An online platform with customized alerting is in future plans. https://m3sys.org/products/
+- [Surface](https://surface.m3sys.org): Website and Google Business Profile management for local businesses. $500 setup; $100/month website only (site, hosting, edits, call tracking); $300/month full package (adds Google Business Profile management, review automation, monthly report and strategy call).
+- [SWFL Real Estate — Weekly Parcel Sales Signals](https://m3sys.org/products/): Weekly Lee County distressed-property list — lis pendens filings and foreclosure / tax-deed auctions matched to the property appraiser roll and scored for motivation. $99 for a single list, $79/month for weekly CSV delivery by email. Free 10-row sample via travis@m3sys.org.
+
+## Services
+- [Services overview](https://m3sys.org/services/): Data, Full-Stack Development, Artificial Intelligence, Automation, Digital Presence — plus on-site services in Southwest Florida. Every service quoted flat before work starts.
+- [Data](https://m3sys.org/services/data/): Data pipelines, web scraping and data collection, qualified lead gathering.
+- [Full-Stack Development](https://m3sys.org/services/full-stack/): Web apps, REST APIs, CRM systems, websites.
+- [Artificial Intelligence & LLM Systems](https://m3sys.org/services/ai/): RAG systems grounded in your data, machine learning, chat bots.
+- [Automation](https://m3sys.org/services/automation/): Workflows, approval queues, monitoring.
+- [Digital Presence Management](https://m3sys.org/services/digital-presence/): Search Engine Optimization, search marketing, content, social.
+- [On-Site Services](https://m3sys.org/services/on-site/): Equipment install, computer setup and data transfer, server and office networks in Fort Myers, Cape Coral, Lehigh Acres and Estero. Most jobs flat-rated $50-$100, quoted first.
 
 ## About
-- About & Initiatives: https://m3sys.org/about/
+- [About](https://m3sys.org/about/): One-person studio run by Travis White in Fort Myers, Florida.
 
-## Blog
-- [From the Workbench](https://m3sys.org/blog/): Writing from m3sys on data pipelines, software, and Artificial Intelligence — what works, what doesn't, and what it costs.
-- [Tech Debt at Machine Speed](https://m3sys.org/blog/tech-debt-at-machine-speed/): LLMs produce plausible code faster than anyone can review it, so tech debt now accumulates at generation speed — what that debt looks like and the guardrails that keep a codebase clean.
-- [Impact of AI on Software Roles](https://m3sys.org/blog/impact-of-ai-on-software-roles/): AI is reshaping software engineering — augmentation over replacement, a rising bar for juniors, and new roles emerging as routine coding gets delegated to the machine.
-- [Tags](https://m3sys.org/blog/tags/): Every topic on the blog, counted — browse posts by tag.
-- [Archive](https://m3sys.org/blog/archive/): Every post, grouped by year and month.
-- RSS: https://m3sys.org/blog/rss.xml
-
-## Code
+## Contact
+- Email: travis@m3sys.org
 - GitHub: https://github.com/m3sys
