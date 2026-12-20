@@ -5,13 +5,14 @@
 
 ## Products
 
-Two products. Clear prices. Surface keeps local businesses visible on Google. The Lee County Real Estate Hotlist is a weekly distressed-property list for Lee County investors. Everything else is services, quoted flat before work starts.
+Two products. Clear prices. Surface helps local businesses establish a brand online. The Lee County Real Estate Hotlist is a weekly distressed-property list for Lee County investors. Everything else is services, quoted flat before work starts.
 
 ### Surface — https://surface.m3sys.org
-A website and Google Business Profile, managed for you. Posts and images are prepared automatically, reviewed by a human, and published only after approval.
-- Website only — $100/month: site, hosting, edits, call tracking
-- Full package — $300/month: everything above, plus Google Business Profile management, review automation, monthly report and strategy call
-- Setup — $500 one time on either plan
+We help local businesses establish a brand online — one consistent look, voice, and presence across website, Google Business Profile, and content. Completely hands-off, with a Monthly Job Value Report showing exactly how much money we are helping them earn.
+- Foundation — $150/month: domain, website design, hosting, pro email, SEO platform with monthly Job Value Reports, AI-friendly content
+- Complete — $300/month: everything in Foundation, plus siloed content, Google Business Profile verification, weekly updates, and post scheduling
+- Custom — quoted: CRMs, mobile apps, financial and internal tools
+- Setup — $500 one time on Foundation or Complete
 For local businesses that need to be found on Google. Live, taking customers.
 
 ### Lee County Real Estate Hotlist — https://m3sys.org/products/
@@ -19,7 +20,7 @@ A weekly list of distressed Lee County properties: lis pendens filings from the 
 - $99 for a single week's list
 - $79/month for weekly delivery by email (CSV)
 - Free 10-row sample — check the data against public records before you buy; request via travis@m3sys.org
-Coverage: Lee County, FL. Delivery: CSV by email. Built for investors and wholesalers working Lee County.
+Coverage: Lee County, FL. Delivery: CSV by email. Lee County Dashboard Beta: scored parcels and auction calendar at a glance, now in beta — subscribers get first access. Built for investors and wholesalers working Lee County.
 
 ## Services
 
