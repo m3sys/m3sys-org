@@ -86,3 +86,15 @@ html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
 
 @keyframes aqflow{to{stroke-dashoffset:-17}}
 @keyframes aqpulse{0%{transform:scale(.7);opacity:.55}100%{transform:scale(1.5);opacity:0}}
+/* GitHub activity + m3 news two-column (above quote request) */
+.home-columns{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:start;max-width:1180px;margin:18px auto 0}
+.home-columns .gh-activity{max-width:none;margin:0;padding:26px 0 8px}
+.m3-news{padding:26px 0 8px}
+.m3-news-list{list-style:none;margin:18px 0 0;padding:0;border:1px solid var(--line);background:rgba(10,10,9,.9)}
+.m3-news-list li{display:grid;gap:4px;padding:13px 18px;font-size:14.5px;border-bottom:1px solid rgba(201,168,106,.12)}
+.m3-news-list li:last-child{border-bottom:none}
+.m3-news-list time{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.m3-news-list a{color:var(--teal);font-weight:700;text-decoration:none}
+.m3-news-list a:hover{text-decoration:underline}
+@media(max-width:860px){.home-columns{grid-template-columns:1fr}}
+html[data-theme="light"] .m3-news-list{background:rgba(253,250,240,.94)}
