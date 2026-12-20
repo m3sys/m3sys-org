@@ -1,5 +1,7 @@
-/blog/* / 301
-/blog / 301
+/blog/tech-debt-at-machine-speed/ /blog/ 301
+/blog/tech-debt-at-machine-speed /blog/ 301
+/blog/impact-of-ai-on-software-roles/ /blog/ 301
+/blog/impact-of-ai-on-software-roles /blog/ 301
 /services/data/ /services/custom-data-pipelines/ 301
 /services/data /services/custom-data-pipelines/ 301
 /services/full-stack/ /services/full-stack-development/ 301

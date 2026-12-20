@@ -37,6 +37,9 @@ Production web scraping with Scrapy: spiders that extract structured data at sca
 ## About — https://m3sys.org/about/
 m3sys is a one-person systems, data & software studio in Fort Myers, Florida, founded and run by Travis White. Small on purpose: one builder, no handoffs, and a person — not a ticket queue — on the other end of every project. Mission: build useful technology in the open and make it universal — software, standards, and data in forms anyone can use, never gated by budget, credentials, or a closed platform. How we work: describe the problem in plain language, get a flat quote and realistic timeline before anything starts, review the work (nothing goes live unapproved), optional monitoring after it ships. Clients own their sites, their data, and their code.
 
+## Blog — https://m3sys.org/blog/
+Articles are coming — the content plan is in progress. Nothing published yet.
+
 ## Contact
 - Email: travis@m3sys.org
 - GitHub: https://github.com/m3sys

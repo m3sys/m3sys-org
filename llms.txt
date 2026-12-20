@@ -16,6 +16,9 @@
 ## About
 - [About](https://m3sys.org/about/): One-person studio run by Travis White in Fort Myers, Florida.
 
+## Blog
+- [Blog](https://m3sys.org/blog/): Articles coming soon — content plan in progress. No articles published yet.
+
 ## Contact
 - Email: travis@m3sys.org
 - GitHub: https://github.com/m3sys
