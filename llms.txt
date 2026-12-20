@@ -8,10 +8,11 @@
 - [Lee County Real Estate Hotlist](https://m3sys.org/products/): Weekly Lee County distressed-property list — lis pendens filings and foreclosure / tax-deed auctions matched to the property appraiser roll and scored for motivation. $99 for a single list, $79/month for weekly CSV delivery by email. Free 10-row sample via travis@m3sys.org.
 
 ## Services
-- [Services overview](https://m3sys.org/services/): Three services, every one quoted flat before work starts.
+- [Services overview](https://m3sys.org/services/): Four services, every one quoted flat before work starts.
 - [Custom Data Pipelines](https://m3sys.org/services/custom-data-pipelines/): Data collected, cleaned, joined and delivered on a schedule — CSV, Excel, JSON, SQLite, or API.
 - [Full Stack Development](https://m3sys.org/services/full-stack-development/): Complete web applications, REST APIs, CRM systems and websites — database to interface, one builder.
 - [Scrapy Development](https://m3sys.org/services/scrapy-development/): Production web scraping spiders and item pipelines — structured extraction at scale, resumable and monitored.
+- [Custom Architecture](https://m3sys.org/services/custom-architecture/): A tech stack tailored to your needs — automate monotonous workflows, solve business bottlenecks with modular, future-proof tooling chosen for effectiveness, efficiency, and maintainability.
 
 ## About
 - [About](https://m3sys.org/about/): One-person studio run by Travis White in Fort Myers, Florida.

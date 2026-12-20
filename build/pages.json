@@ -2,14 +2,14 @@
  "404": {
   "out": "404.html",
   "title": "Page not found | m3sys",
-  "description": "m3sys builds custom data pipelines, full stack web applications and Scrapy web scrapers in Fort Myers, FL. Products: Surface and the Lee County Real Estate Hotlist.",
+  "description": "m3sys builds custom data pipelines, full stack web applications, Scrapy web scrapers and custom architecture in Fort Myers, FL. Products: Surface and the Lee County Real Estate Hotlist.",
   "path": "/",
   "nav": null
  },
  "about": {
   "out": "about/index.html",
   "title": "About | m3sys",
-  "description": "m3sys is a one-person systems, data and software studio in Fort Myers, Florida: custom data pipelines, full stack development and Scrapy development, plus Surface and the Lee County Real Estate Hotlist.",
+  "description": "m3sys is a one-person systems, data and software studio in Fort Myers, Florida: custom data pipelines, full stack development, Scrapy development and custom architecture, plus Surface and the Lee County Real Estate Hotlist.",
   "path": "/about/",
   "nav": "about"
  },
@@ -23,7 +23,7 @@
  "home": {
   "out": "index.html",
   "title": "m\u00b3 systems \u2014 Minimal, Modular, Meta Systems | Creating actionable business signals from mundane data",
-  "description": "m3sys builds custom data pipelines, full stack web applications and Scrapy web scrapers in Fort Myers, FL. Products: Surface and the Lee County Real Estate Hotlist.",
+  "description": "m3sys builds custom data pipelines, full stack web applications, Scrapy web scrapers and custom architecture in Fort Myers, FL. Products: Surface and the Lee County Real Estate Hotlist.",
   "path": "/",
   "nav": null
  },
@@ -36,8 +36,8 @@
  },
  "services": {
   "out": "services/index.html",
-  "title": "Services \u2014 Custom Data Pipelines, Full Stack Development & Scrapy Development | m3sys",
-  "description": "Three services from m3sys in Fort Myers, FL: Custom Data Pipelines, Full Stack Development, and Scrapy Development. Every service quoted flat before work starts.",
+  "title": "Services \u2014 Custom Data Pipelines, Full Stack Development, Scrapy Development & Custom Architecture | m3sys",
+  "description": "Four services from m3sys in Fort Myers, FL: Custom Data Pipelines, Full Stack Development, Scrapy Development, and Custom Architecture. Every service quoted flat before work starts.",
   "path": "/services/",
   "nav": "services"
  },
@@ -68,5 +68,12 @@
   "description": "Notes from m3sys in Fort Myers, Florida on data pipelines, full stack development, Scrapy web scraping, Surface and the Lee County Real Estate Hotlist. Articles coming soon.",
   "path": "/blog/",
   "nav": "blog"
+ },
+ "services-custom-architecture": {
+  "out": "services/custom-architecture/index.html",
+  "title": "Custom Architecture \u2014 Tailored Tech Stack & Workflow Automation | m3sys",
+  "description": "Custom architecture from m3sys in Fort Myers, FL: a tech stack tailored to your needs \u2014 automate monotonous workflows and solve business bottlenecks with modular, future-proof tooling.",
+  "path": "/services/custom-architecture/",
+  "nav": "services"
  }
 }
