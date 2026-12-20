@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://m3sys.org/</loc></url>
   <url><loc>https://m3sys.org/products/</loc></url>
+  <url><loc>https://m3sys.org/hotlist/</loc></url>
   <url><loc>https://m3sys.org/services/</loc></url>
   <url><loc>https://m3sys.org/services/custom-data-pipelines/</loc></url>
   <url><loc>https://m3sys.org/services/full-stack-development/</loc></url>

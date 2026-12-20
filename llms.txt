@@ -5,7 +5,7 @@
 
 ## Products
 - [Surface](https://surface.m3sys.org): Helps local businesses establish a brand online — website, Google Business Profile, and content, completely hands-off, with a Monthly Job Value Report showing exactly how much money it is helping them earn. $500 setup; Foundation $150/month; Complete $300/month (adds siloed content, Google Business Profile verification, weekly updates, and post scheduling); Custom quoted (CRMs, mobile apps, internal tools).
-- [Lee County Real Estate Hotlist](https://m3sys.org/products/): Weekly Lee County distressed-property list — lis pendens filings and foreclosure / tax-deed auctions matched to the property appraiser roll and scored for motivation. $99 for a single list, $79/month for weekly CSV delivery by email. Free 10-row sample via travis@m3sys.org.
+- [Lee County Real Estate Hotlist](https://m3sys.org/hotlist/): Weekly Lee County distressed-property list — lis pendens filings and foreclosure / tax-deed auctions matched to the property appraiser roll and scored for motivation. $99 for a single list, $79/month for weekly CSV delivery by email. Free 10-row sample via travis@m3sys.org.
 
 ## Services
 - [Services overview](https://m3sys.org/services/): Four services, every one quoted flat before work starts.

@@ -15,12 +15,12 @@ We help local businesses establish a brand online — one consistent look, voice
 - Setup — $500 one time on Foundation or Complete
 For local businesses that need to be found on Google. Live, taking customers.
 
-### Lee County Real Estate Hotlist — https://m3sys.org/products/
+### Lee County Real Estate Hotlist — https://m3sys.org/hotlist/
 A weekly list of distressed Lee County properties: lis pendens filings from the Clerk and foreclosure / tax-deed auctions, matched to the county property appraiser roll and scored for motivation — absentee or out-of-state owner, equity, tenure, entity ownership, auction proximity. Every row carries its reasons in plain English.
 - $99 for a single week's list
 - $79/month for weekly delivery by email (CSV)
 - Free 10-row sample — check the data against public records before you buy; request via travis@m3sys.org
-Coverage: Lee County, FL. Delivery: CSV by email. Lee County Dashboard Beta: scored parcels and auction calendar at a glance, now in beta — subscribers get first access. Built for investors and wholesalers working Lee County.
+Signals: lis pendens (30 days), foreclosure and tax-deed auctions (30 days, with dates), absentee/out-of-state owner, equity proxy (labeled, flagged verify-equity where capped), tenure, no homestead, entity owner — stacked into a score with plain-English reasons per parcel. CSV columns: parcel/strap, site and mailing address (mail-ready), owner, score, reasons, auction date, equity estimate. Sources: Lee County Clerk, RealForeclose, RealTaxDeed, LCPA parcel roll (~563k parcels), joined weekly; matching exact or parked, never guessed. Coverage: Lee County, FL (rest of SWFL rolling out). Delivery: weekly CSV by email. No skip-traced phone numbers promised. Monthly cancel anytime. Lee County Dashboard Beta: scored parcels and auction calendar at a glance, now in beta — subscribers get first access. Built for investors and wholesalers working Lee County.
 
 ## Services
 

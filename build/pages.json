@@ -75,5 +75,12 @@
   "description": "Custom architecture from m3sys in Fort Myers, FL: a tech stack tailored to your needs \u2014 automate monotonous workflows and solve business bottlenecks with modular, future-proof tooling.",
   "path": "/services/custom-architecture/",
   "nav": "services"
+ },
+ "hotlist": {
+  "out": "hotlist/index.html",
+  "title": "Lee County Real Estate Hotlist \u2014 Weekly Motivated-Seller Signals | m3sys",
+  "description": "Lee County Real Estate Hotlist: lis pendens filings and foreclosure / tax-deed auctions joined to the property appraiser roll, scored and stacked, delivered weekly by email CSV. $99 one list or $79/month. Free 10-row sample.",
+  "path": "/hotlist/",
+  "nav": "products"
  }
 }
