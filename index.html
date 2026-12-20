@@ -329,7 +329,16 @@ html[data-theme="light"] .gh-activity-list{background:rgba(253,250,240,.94)}
 .m3-news-list a{color:var(--teal);font-weight:700;text-decoration:none}
 .m3-news-list a:hover{text-decoration:underline}
 @media(max-width:860px){.home-columns{grid-template-columns:1fr}}
-html[data-theme="light"] .m3-news-list{background:rgba(253,250,240,.94)}</style>
+html[data-theme="light"] .m3-news-list{background:rgba(253,250,240,.94)}
+/* Typography match: news + GitHub body text like describe-it box (Manrope 16/1.6, regular weight); news off-white var(--text), not blue/teal */
+.m3-news-list li{font-size:16px;line-height:1.6;font-weight:400;color:var(--text)}
+.m3-news-list a{color:var(--text);font-weight:400;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-bright)}
+.m3-news-list a:hover{color:var(--text);text-decoration-color:var(--gold2)}
+.gh-activity-list li{font-size:16px;line-height:1.6;font-weight:400}
+.gh-main{color:var(--muted);font-weight:400}
+.gh-main a,.gh-activity-note a{color:var(--text);font-weight:400;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-bright)}
+.gh-main a:hover,.gh-activity-note a:hover{color:var(--text);text-decoration-color:var(--gold2)}
+.gh-pill{font-weight:400}</style>
 </head>
 <body>
 <canvas id="geo" aria-hidden="true"></canvas>
